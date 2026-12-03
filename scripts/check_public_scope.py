@@ -1,6 +1,8 @@
 """Reject manuscript, handoff, and agent artifacts in Git or a built site."""
 from __future__ import annotations
 import argparse
+import hashlib
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -30,13 +32,30 @@ def forbidden_bytes(data: bytes) -> bool:
     return head.startswith((b'\\documentclass', b'@article{', b'@book{', b'@misc{'))
 
 
+# Exact public artifacts only. The upstream author-uploaded PDF keeps its existing
+# revision. Numerical arrays, tables and the four article panels are checked by hash.
+PUBLIC_BINARY_PATHS = {
+    'Li7_TMDs.pdf',
+    'results/phase2/coefficients.csv.gz',
+    'results/phase2/sensitivity.npz',
+    *('publication/prd/figures/' + name + '.pdf' for name in (
+        'li7_gluon_helicity', 'li7_quark_helicity',
+        'li7_quark_octupoles', 'li7_gluon_sivers_signed')),
+}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site', type=Path, help='Inspect an actual MkDocs output tree.')
     args = parser.parse_args()
     tracked = subprocess.check_output(['git', 'ls-files', '--cached', '-z'], cwd=ROOT)
     paths = [value.decode('utf-8', 'surrogateescape') for value in tracked.split(b'\0') if value]
-    offenders = [f'Git: {path}' for path in paths if forbidden(path)]
+    registered = json.loads(subprocess.check_output(
+        ['git', 'show', ':publication/prd/public-binaries.json'], cwd=ROOT))
+    offenders = []
+    if set(registered) - PUBLIC_BINARY_PATHS or set(registered) - set(paths):
+        offenders.append('Unknown or absent registered public binary')
+
     staged = subprocess.check_output(['git', 'ls-files', '--stage', '-z'], cwd=ROOT)
     for entry in staged.split(b'\0'):
         if not entry:
@@ -48,7 +67,10 @@ def main() -> int:
             offenders.append(f'Git symlink: {path}')
         elif mode in (b'100644', b'100755'):
             content = subprocess.check_output(['git', 'show', ':' + path], cwd=ROOT)
-            if forbidden_bytes(content):
+            if path in registered:
+                if hashlib.sha256(content).hexdigest() != registered[path]:
+                    offenders.append(f'Git public binary checksum: {path}')
+            elif forbidden(path) or forbidden_bytes(content):
                 offenders.append(f'Git content: {path}')
     if args.site:
         if not args.site.is_dir():

@@ -1,0 +1,14 @@
+{
+  "backend": "pdf_gaussian",
+  "xbar": [0.02, 0.05, 0.12, 0.2, 0.3, 0.45, 0.6, 0.72, 0.85, 1.02, 1.15],
+  "k_GeV": [0.02, 0.08, 0.16, 0.25, 0.35, 0.45, 0.5, 0.55, 0.65, 0.8, 1.0, 1.2, 1.5],
+  "reference": {"ap":0.11,"ass":0.11,"beta":0.25,"lam":0.5,"cutoff":0.85,"separation":0.010,"mode":"recoil"},
+  "modes": ["recoil","frozen","smeared"],
+  "scenarios": ["minimal","even","plus","minus"],
+  "orders": [[24,4],[40,6],[64,10]],
+  "extended_cutoff": 1.1,
+  "width_scenarios": [0.12,0.18,0.24],
+  "beta_scenarios": [0.15,0.25,0.4],
+  "replicas": [1,95],
+  "Q0_GeV": 2.49622
+}

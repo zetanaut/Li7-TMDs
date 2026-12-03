@@ -1,0 +1,10 @@
+{
+  "CG_absolute": 1.3364888381503475e-15,
+  "direct_complex_state_absolute": 7.0912165028858e-11,
+  "rotation_absolute": 7.105427357601002e-15,
+  "frozen_g30_absolute": 7.896461262646426e-15,
+  "upper_q4_g5_absolute": 1.0191500421363742e-17,
+  "min_source_eigenvalue_over_f00": 0.45203084055096027,
+  "frozen_g30_node_GeV": 0.5029075461752388,
+  "frozen_integral": 1.2429293705373823e-15
+}

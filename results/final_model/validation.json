@@ -1,0 +1,22 @@
+{
+  "base": "6b1882fa8679aa07fa7761ac996b4d481fc89e01",
+  "derived_rows": 16464,
+  "preserved_archive_rows": 15288,
+  "scoped_grid_cells": 42,
+  "primary_benchmark": {
+    "u": 14,
+    "d": 14,
+    "g": 14
+  },
+  "bcr_past_direct_max_over_f00": 0.0,
+  "native_max_moment_residual": 6.967729691739992e-09,
+  "sha256": {
+    "results/phase2_recovery/coefficients.csv": "da0c79812c3481efdb6bb46cd78e2ef38b7ba9ba78c3ea25067376841f118284",
+    "results/phase2_recovery/jam_valence.csv": "d4ccb9a8bcd4d1c56bebffce85a2e18373a4e844e84cce409a1ce667b1e36bc9",
+    "results/phase2_recovery/representative.csv": "4bebf81fa6bc6d0cc5cde54cf78e8a6b78f8d7e7535f0f3a253ea6de123b2f39",
+    "results/phase2/sensitivity.npz": "58ddbc4fcca50b46bdccc9c1c908886cf52d5515d787bd2d04d9b9ef3011c6fa",
+    "results/phase2/mechanisms.csv": "04541a6e87cc5be1bb38e86517f9c0415b86e750d1fb6483f16246448355d54f",
+    "results/phase2/alternative_summary.csv": "fc3b1180b091b6297b4c64d1f0a558fed7ca8cf7cbb3ec3c1851c821e171e105",
+    "results/phase2/pdf_intervals.csv": "d7a1787ace06ec7255bd241506f5a81c94a253b2f599d2b66280af3a79203530"
+  }
+}

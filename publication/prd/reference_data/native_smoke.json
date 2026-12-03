@@ -1,0 +1,38 @@
+[
+  {
+    "model": "A-BCR08_tree-v1",
+    "flavor": "u",
+    "xbar": 0.3,
+    "k_GeV": 0.45,
+    "link": "[+]",
+    "f00": 34.75164459084538,
+    "quark.f.20[0]": 0.0013840690134170864,
+    "quark.g.30[0]": -0.00018447508151412257,
+    "compared_slots": 32,
+    "max_absolute_difference": 0.0
+  },
+  {
+    "model": "A-BCR08_tree-v1",
+    "flavor": "d",
+    "xbar": 0.3,
+    "k_GeV": 0.45,
+    "link": "[+]",
+    "f00": 39.02480729193541,
+    "quark.f.20[0]": 0.0010154678484795559,
+    "quark.g.30[0]": -0.0006082529773383253,
+    "compared_slots": 32,
+    "max_absolute_difference": 0.0
+  },
+  {
+    "model": "R1-tree-v1",
+    "flavor": "g",
+    "xbar": 0.3,
+    "k_GeV": 0.45,
+    "link": "[+,+]",
+    "f00": 24.426683256559322,
+    "gluon.f.20[0]": -0.0006007100664277841,
+    "gluon.g.30[0]": 0.0007255312721907264,
+    "compared_slots": 32,
+    "max_absolute_difference": 0.0
+  }
+]

@@ -1,6 +1,6 @@
 # Li7-TMDs
 
-This site explains the executable checks of spin-3/2 target-polarization algebra, leading-twist quark and gluon tensor bases, a selected electromagnetic SIDIS trace, and a Born-level gluon hard response. The motivating target is polarized lithium-7. The algebraic target-spin basis is general to spin 3/2.
+This site explains the executable checks of spin-3/2 target-polarization algebra, leading-twist quark and gluon tensor bases, a selected electromagnetic SIDIS trace, and a Born-level gluon hard response. The [canonical lithium-7 model](li7-model.md) supplies numerical estimates of the incoming-target octupoles. The algebraic target-spin basis is general to spin 3/2.
 
 The run-scoped `baseline` profile verifies the historical calculations. The cumulative profiles add independent finite-dimensional, process, and limit checks. The `full` profile executes the declared finite computational program and the [convention closure review](convention-closure.md). The author-approved Born index correction is included. Deployment requires separate exact-commit approval after full validation.
 

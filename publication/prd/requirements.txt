@@ -1,0 +1,2 @@
+-r ../../requirements-repro-py311.txt
+scipy==1.17.1

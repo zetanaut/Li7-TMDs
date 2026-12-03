@@ -23,9 +23,9 @@ A spin-3/2 density matrix has rank-0 unpolarized, rank-1 vector, rank-2 quadrupo
 
 `src/gluon_born_response.py` calculates a specified, coupling-stripped Born response for γ* g → Q Q̄. It checks physical kinematics, photon and gluon Ward identities, hard-matrix Hermiticity, positivity, and its four Stokes coefficients. The [reference point](results/gluon_born_report.json) and [36-point grid](results/gluon_born_grid_report.json) use the corrected physical-electron-helicity convention; a fresh baseline run evaluates them again. The pre-correction contraction is available only through the explicitly labeled legacy interface. See the [ordered-current convention](docs/convention-closure.md).
 
-## What the repository does not do
+## Lithium-7 nuclear model
 
-It does not calculate nonperturbative lithium-7 TMDs, fit data, contain a nuclear wave-function model, or prove arbitrary-process all-orders TMD factorization. The Born coefficients are hard-response diagnostics, not lithium-7 cross-section predictions.
+The canonical one-body impulse calculation gives numerical estimates of the incoming-target octupole TMDs. At x̄=0.30 and kT=0.45 GeV the native tree helicity ratio g30/f00 is −0.0001845 for valence u, −0.0006083 for valence d and +0.0007255 for gluons. The quark and gluon calculations use different native scales. The 32-slot model tables distinguish resolved signals, selection rules, omitted inputs and unavailable sources. [Models, conventions and reproducibility](publication/prd/README.md)
 
 ## Install and run
 

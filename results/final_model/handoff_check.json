@@ -1,0 +1,9 @@
+{
+  "benchmark_rows": 168,
+  "coverage_groups": 20,
+  "max_abs_numeric_difference": 3.552713678800501e-15,
+  "sha256": {
+    "benchmark_octupoles.csv": "4310a080a69a4bcb49677a5ed142afa2e5591adfbe7c356e756c6344eee82e96",
+    "coverage.csv": "68aa22bd3f8f1908a39bda811ad6cca749fc074f4215d9b08ac020b2dd21b4ab"
+  }
+}
