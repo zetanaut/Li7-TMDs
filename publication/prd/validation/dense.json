@@ -1,0 +1,26 @@
+{
+  "records": 23400,
+  "evaluations": 780,
+  "coarse_quadrupole_helicity_rows": 6,
+  "accepted": 12147,
+  "rejected": 11253,
+  "changed_masks": 0,
+  "maximum_absolute_difference_by_raw_column": {
+    "amplitude": 1.9610979506978765e-12,
+    "error": 3.319655661471188e-11,
+    "f00": 1.9610979506978765e-12,
+    "f00_error": 3.319655661471188e-11,
+    "eig": 8.952838470577262e-13,
+    "matrix_error": 3.356579201262099e-11,
+    "negative_fraction": 5.551115123125783e-16,
+    "outside_fit_fraction": 1.6887719385882613e-20
+  },
+  "maximum_accepted_octupole_xA_w_difference": 5.000340419503146e-16,
+  "maximum_accepted_octupole_scaled_ratio_difference": 1.5276668818842154e-13,
+  "one_factor_cells": 9,
+  "one_factor_records": 270,
+  "one_factor_changed_resolution": 0,
+  "tested_floor_decisions": 192,
+  "changed_floor_decisions": 0,
+  "maximum_extended_peak_over_archived": 1.264580304220889
+}

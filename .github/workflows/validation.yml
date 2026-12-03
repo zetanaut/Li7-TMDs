@@ -10,8 +10,12 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
-      - run: python -m pip install -r requirements-repro-py311.txt
+      - run: python -m pip install -r publication/prd/requirements.txt
       - run: python -m pip check
+      - name: Verify publication assets and native model benchmark
+        run: |
+          (cd publication/prd && sha256sum -c SHA256SUMS)
+          PYTHONPATH=src:. python -m publication.prd.check_native
       - name: Execute complete same-revision validation
         shell: bash
         run: |

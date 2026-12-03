@@ -17,3 +17,14 @@ The native spectator sector has no fitted sea. A separate helicity comparison us
 The restricted Sivers source supplies signed, finite-order responses normalized to its matching positive tree number density. Constituent positivity fails at the benchmark even though the integrated nuclear matrix has a positive minimum eigenvalue. The disputed linearity expressions enter separate sensitivity scenarios. Full two-vertex odd inputs remain unavailable. A selection rule, an input omitted by a model, an unresolved amplitude, and an unavailable source have separate table statuses.
 
 The model and reproduction files are in the [PRD software directory](https://github.com/zetanaut/Li7-TMDs/tree/prd-publication/publication/prd). The original coarse [32-slot coefficients](https://github.com/zetanaut/Li7-TMDs/blob/prd-publication/results/phase2_recovery/coefficients.csv) retain their numerical errors, masks, links, native scales and units.
+
+## Publication figures
+
+The tree panels show $x_A w$ with a three-width oscillator envelope at $\bar x=0.30$. All three widths must meet the numerical criteria. The signed gluon panels use $10^3 w/f_{00}^{\rm tree}$ on the future WW staple. Their source fails the positive-density interpretation at the benchmark. Each plot uses directly calculated samples and displays gaps at rejected points.
+
+- [Gluon helicity](https://github.com/zetanaut/Li7-TMDs/blob/prd-publication/publication/prd/figures/li7_gluon_helicity.png)
+- [Quark helicity](https://github.com/zetanaut/Li7-TMDs/blob/prd-publication/publication/prd/figures/li7_quark_helicity.png)
+- [Quark helicity flip](https://github.com/zetanaut/Li7-TMDs/blob/prd-publication/publication/prd/figures/li7_quark_octupoles.png)
+- [Signed gluon Sivers](https://github.com/zetanaut/Li7-TMDs/blob/prd-publication/publication/prd/figures/li7_gluon_sivers_signed.png)
+
+The [reproduction guide](https://github.com/zetanaut/Li7-TMDs/tree/prd-publication/publication/prd) includes the vector files, the raw and screened 23,400-row tables, the full production command and convergence evidence.

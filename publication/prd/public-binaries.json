@@ -1,5 +1,11 @@
 {
   "Li7_TMDs.pdf": "de8c0aa89a5ddf15f47f302a06b1525a93b1ae1e3243312a3ac7281594747a66",
   "results/phase2/coefficients.csv.gz": "328d6d0d6fec39dc5bbb7054c5acbceca3ef91b916a9262c76913e443b64f79e",
-  "results/phase2/sensitivity.npz": "58ddbc4fcca50b46bdccc9c1c908886cf52d5515d787bd2d04d9b9ef3011c6fa"
+  "results/phase2/sensitivity.npz": "58ddbc4fcca50b46bdccc9c1c908886cf52d5515d787bd2d04d9b9ef3011c6fa",
+  "publication/prd/figures/li7_gluon_helicity.pdf": "f6299f8a5d98716d083221275b0613f384d1d51a452b0ea3bb8d92fddd974f5d",
+  "publication/prd/figures/li7_quark_octupoles.pdf": "3f04ff60bdd0bcab1d0d247aeb0f5fe2be9260c9b31fae34e8af9e003c74a650",
+  "publication/prd/figures/octupole_rotation.pdf": "d95e38ca96a734d66fe2041f0ccace4be478c172f3e63ddab1668c4c3fcc150c",
+  "publication/prd/figures/li7_quark_helicity.pdf": "a53415d281be57438abb7f1603d3f7bb842e9136aa2b3edd9a8d63002d107d60",
+  "publication/prd/figures/li7_gluon_sivers_signed.pdf": "dd36b6e57f04d51af8102c46277c3b9d47c4c4d84efe626cdd84c50b6205c877",
+  "publication/prd/figures/born_analyzers.pdf": "1e0672aaed416683bb8e3165e2071bf6924b0183781742b360a9742f959cc5dc"
 }

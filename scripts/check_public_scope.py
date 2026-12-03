@@ -40,7 +40,8 @@ PUBLIC_BINARY_PATHS = {
     'results/phase2/sensitivity.npz',
     *('publication/prd/figures/' + name + '.pdf' for name in (
         'li7_gluon_helicity', 'li7_quark_helicity',
-        'li7_quark_octupoles', 'li7_gluon_sivers_signed')),
+        'li7_quark_octupoles', 'li7_gluon_sivers_signed',
+        'born_analyzers', 'octupole_rotation')),
 }
 
 

@@ -2,6 +2,21 @@
 
 The canonical model is frozen at reviewed revision `83105b0fd22c6869b454210ebb35349f4d56b166`, with restricted-source recovery at `6b1882fa8679aa07fa7761ac996b4d481fc89e01`. The original submission reference is `19fa1a9719ca71fe5325243cf695d2ded2d890b4`. The public integration preserves the intervening upstream work at `024d3f9faf70681486cff4f5207435e43ab8d68c`.
 
+## Article figures and dense tables
+
+| Figure | Ordinate and slices |
+|---|---|
+| [Gluon helicity](figures/li7_gluon_helicity.pdf) | Four restricted-tree helicity amplitudes, x_A w versus k_T² and x̄ |
+| [Quark helicity](figures/li7_quark_helicity.pdf) | Four valence helicity amplitudes, x_A w at x̄=0.30 |
+| [Quark helicity flip](figures/li7_quark_octupoles.pdf) | Seven valence helicity-flip amplitudes, including the unresolved d fourth-order branch |
+| [Signed gluon Sivers](figures/li7_gluon_sivers_signed.pdf) | Three future-WW responses, 1,000 w / matched tree f₀₀. All change sign on staple reversal. |
+
+Vector PDFs and PNG previews share basenames. The two standalone theory figures retain the Born and spin-rotation conventions. The publication files are the frozen author-supplied exports. [Raw native evaluations](plot_data/dense_curves.csv) · [Screened plot records](plot_data/dense_curves_screened.csv) · [Quadrupole and helicity checks](plot_data/quadrupole_reference.csv) · [Asset checksums](SHA256SUMS)
+
+The density panels use x_A w in GeV⁻² with x_A=x̄/7 and w=cₙ(k_T/M_A)ⁿ C. The gluon columns fix x̄ at 0.12, 0.30 and 0.45 or k_T at 0.16, 0.45 and 0.80 GeV. At x̄=0.30 the shaded envelope uses aₛ=aₚ=0.09, 0.11, 0.13 GeV wherever all three widths pass. The width variation measures nuclear model sensitivity. A gap indicates a rejected sample. Lines join adjacent directly calculated points in the same accepted segment.
+
+The published raw dense schema contains numerical projections from each operator used to build a curve. Only g helicity is used from the tree gluon operator and only the three f number octupoles from its Sivers extension. For channel availability, exact model zeros, original coefficient status, both staples and all 32 coefficients use the reviewed coarse tables below. A numerical zero in an unused dense projection carries no additional physical claim.
+
 ## Native model and coarse data
 
 | Use | Model | Scale and staple |
@@ -52,3 +67,27 @@ python scripts/run_validation.py --profile full --output-root ../formal-evidence
 ```
 
 The full-support native valence moments reach an absolute residual of about 7×10⁻⁹, including the region x̄>1. At x̄=0.30 and k=0.45 GeV the signed gluon Sivers source fails the constituent positivity screen. Its ratio measures a signed finite-order response relative to its own positive tree f00. The restricted fit supplies only one fitted replica. Nuclear width sensitivity and numerical convergence are separate quantities.
+
+## Dense physics run, screening and plots
+
+Run these commands from the repository root with the environment above. They write the regenerated products to a separate directory. `all` runs the central slices, their width variations and near-zero fixed-k normalization points in reference order. Individual batches can also be run with `central`, `width` and `nearzero`. The combined driver preserves a single CSV header. The central gluon backend selects the tree and Sivers blocks directly from recovery.model.Restricted. All phase2 and recovery physics modules used by the publication driver come from the integrated repository.
+
+```sh
+export PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
+export SOURCE_DATE_EPOCH=0
+mkdir -p prd-run/run prd-run/figures
+python -m publication.prd.dense_prd prd-run/run/dense_curves.csv all --workers 4
+python publication/prd/scripts/plot_dense.py --data prd-run/run --out prd-run/figures
+python -m publication.prd.convergence prd-run/one_factor.csv
+python -m publication.prd.check_floor prd-run/floor.csv
+python -m publication.prd.verify_dense prd-run
+(cd publication/prd && shasum -a 256 -c SHA256SUMS)
+```
+
+The 780 direct evaluations (four CPU workers, 76 seconds in the integration environment) yield 23,400 rows. Reserve about 30 MB for tables, diagnostic CSVs and figures, plus the Python environment. Each cell compares the 36×24×24 integration with 44×30×32 and with the extended cutoff/range, including a 48-to-72 mass-order change for gluons. Nine representative cells additionally vary individual integration settings, including the node near k_T=0.20 GeV and the small fourth harmonic. Their 270 projected records retain the combined-refinement resolution decisions. [One-factor variations](validation/one_factor.csv)
+
+Screening requires f₀₀>8e₀ and at least 1% of the sampled peak density. Resolved numerators exceed 8e with relative numerical error at most 0.5%. Tree panels enforce both spectral screens and the gluon fit-domain screen. The signed Sivers panels retain the fit and density screens and normalize to the verified matching tree f₀₀. Original overlapping masks apply at the central width. Adding k_T=0 and eight additional density probes increased the largest sampled peak by 26.5%, with the same floor decision at all 192 fixed-k points. [Density-floor checks](validation/floor.csv)
+
+The independently regenerated run passed all 817 overlapping coarse-amplitude comparisons and reproduced every dense eligibility flag (12,147 accepted and 11,253 rejected records across all exported labels). All six supplied quadrupole/helicity reference rows matched the lower-rank archive within CSV rounding. Over accepted octupoles, the largest difference in x_A w was 5.1×10⁻¹⁶ GeV⁻² and the largest difference in 1,000 w/f₀₀ was 1.6×10⁻¹³. The published figure exports identify Matplotlib 3.10.8; this reproduction uses the repository's locked Matplotlib version. Font rasterization and PDF metadata can change file hashes. The review packet includes regenerated renders and the frozen-file hashes. [Numerical comparison](validation/dense.json)
+
+The numerical figures use the BCR quark source and the restricted WW gluon source credited in the model registry. The frozen single-replica gluon curves have no parameter-ensemble uncertainty band. The separate finite-order linearity ambiguity concerns the secondary scenarios. [BCR](https://arxiv.org/abs/0807.0323) · [T-even gluon model](https://doi.org/10.1140/epjc/s10052-020-8327-6) · [WW odd gluon source](https://doi.org/10.1140/epjc/s10052-024-12927-y)
