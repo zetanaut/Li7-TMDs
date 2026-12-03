@@ -9,7 +9,7 @@ import numpy as np
 from nuclear_model.spin import projector
 from phase2.convolution import Spectator, direct, weighted
 from phase2.production import MODEL
-from .dense_prd import Gluon
+from .dense import Gluon
 
 POINTS = [
     ("quark", 0.30, 0.002, 0.11, "small-k unresolved fourth harmonic"),

@@ -1,4 +1,4 @@
-"""Review figures and channel tables from serialized distributions."""
+"""Distribution figures and channel tables from serialized distributions."""
 import argparse
 import csv
 import json
@@ -94,6 +94,6 @@ def draw(folder,out):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--input',type=Path,default=Path('results/nuclear_model/review'))
+    p.add_argument('--input',type=Path,default=Path('results/nuclear_model/distributions'))
     p.add_argument('--output',type=Path,default=Path('results/nuclear_model/figures'))
     args=p.parse_args();draw(args.input,args.output)

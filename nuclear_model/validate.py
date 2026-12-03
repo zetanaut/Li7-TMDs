@@ -74,6 +74,6 @@ if __name__=='__main__':
     p.add_argument('--profile',choices=['nuclear_model'],default='nuclear_model')
     p.add_argument('--output-root',type=Path,default=Path('validation_runs'))
     p.add_argument('--jam-repo',type=Path,required=True)
-    p.add_argument('--review',type=Path,default=Path('results/nuclear_model/review'))
+    p.add_argument('--distributions','--review',dest='distributions',type=Path,default=Path('results/nuclear_model/distributions'))
     p.add_argument('--config',type=Path,default=Path(__file__).with_name('config.json'))
-    args=p.parse_args();run(args.output_root,args.jam_repo,args.config,args.review)
+    args=p.parse_args();run(args.output_root,args.jam_repo,args.config,args.distributions)

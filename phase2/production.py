@@ -21,7 +21,7 @@ def mineig(source,flavors):
 def build(repo):
     central=JamGrid(repo)
     pdf=JamGrid(repo,range(96))
-    prior=json.loads(Path('results/nuclear_model/review/manifest.json').read_text())['data_sha256']
+    prior=json.loads(Path('results/nuclear_model/distributions/manifest.json').read_text())['data_sha256']
     from nuclear_model.produce import digest
     assert all(digest(repo/name)==sha for name,sha in prior.items())
     batched=OUT/'jam'

@@ -36,9 +36,12 @@ def forbidden_bytes(data: bytes) -> bool:
 # revision. Numerical arrays, tables and the four article panels are checked by hash.
 PUBLIC_BINARY_PATHS = {
     'Li7_TMDs.pdf',
+    *('technical-companion/' + name for name in (
+        'technical_companion.pdf', 'technical_companion.tex', 'technical_companion.bbl',
+        'references.bib', 'figures/born_analyzers.pdf', 'figures/octupole_rotation.pdf')),
     'results/phase2/coefficients.csv.gz',
     'results/phase2/sensitivity.npz',
-    *('publication/prd/figures/' + name + '.pdf' for name in (
+    *('models/lithium7/figures/' + name + '.pdf' for name in (
         'li7_gluon_helicity', 'li7_quark_helicity',
         'li7_quark_octupoles', 'li7_gluon_sivers_signed',
         'born_analyzers', 'octupole_rotation')),
@@ -52,7 +55,7 @@ def main() -> int:
     tracked = subprocess.check_output(['git', 'ls-files', '--cached', '-z'], cwd=ROOT)
     paths = [value.decode('utf-8', 'surrogateescape') for value in tracked.split(b'\0') if value]
     registered = json.loads(subprocess.check_output(
-        ['git', 'show', ':publication/prd/public-binaries.json'], cwd=ROOT))
+        ['git', 'show', ':models/lithium7/public-binaries.json'], cwd=ROOT))
     offenders = []
     if set(registered) - PUBLIC_BINARY_PATHS or set(registered) - set(paths):
         offenders.append('Unknown or absent registered public binary')

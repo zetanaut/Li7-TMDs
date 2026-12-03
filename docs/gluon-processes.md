@@ -6,7 +6,7 @@ The cumulative `gluon-processes` profile extends `quark-processes`. It checks th
 
 The source's conjugate-amplitude-first convention is $B_{ij}=\sum_X M_iM_j^*$, $D_{ij}=e_i^*e_j$, and $W=\operatorname{Tr}(BD)$. The circular Stokes coefficient is $b_G=\operatorname{Im}B_{xy}$. The Stokes module checks symbolic projections, the characteristic polynomial, complex and mixed polarization rates, and passive unitary basis covariance. A circular example distinguishes transposing just B or D.
 
-The reviewed source rows in `src/gluon_response_fixture.py` are separate from the generators. `src/gluon_responses.py` evaluates every row through a Cartesian correlator and matrix trace, and separately through the complex-helicity construction. Both are compared as exact Fourier/Laurent identities with the fixture. There are 8 number, 8 helicity, and 16 linear-polarization coefficients, partitioned 2, 6, 10, 14 by target rank. The low linear branches have factors $1/2,1,1$ for $m=1,2,3$; all high branches have $1/4$. The symbolic parent mass is positive and $t=|k_T|/M_A$.
+The reference rows in `src/gluon_response_fixture.py` are separate from the generators. `src/gluon_responses.py` evaluates every row through a Cartesian correlator and matrix trace, and separately through the complex-helicity construction. Both are compared as exact Fourier/Laurent identities with the fixture. There are 8 number, 8 helicity, and 16 linear-polarization coefficients, partitioned 2, 6, 10, 14 by target rank. The low linear branches have factors $1/2,1,1$ for $m=1,2,3$; all high branches have $1/4$. The symbolic parent mass is positive and $t=|k_T|/M_A$.
 
 ## Physical octupole separation
 

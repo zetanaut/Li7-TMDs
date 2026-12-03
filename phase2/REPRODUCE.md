@@ -1,4 +1,4 @@
-# Reproducing the review
+# Reproducing the constituent and nuclear calculations
 
 Run commands from the repository root. The production interpreter was Python 3.11 with the Phase I locked dependencies. The second interpreter provides PyMuPDF for digitization and LHAPDF 6.5.5 for independently released grids. The formal and nuclear manifests record versions. The files under `results/phase2/` are already built. Use a fresh checkout or a separate copy for regeneration. Both production workers write atomic files by nuclear fraction and resume completed batches. Start a fresh output directory after changing scientific inputs or quadrature settings. The JAM workload contains 324 cells, three central refinements and 96 members. The native pilot contains 126 model cells and five or six independent refinements per cell. The pilot ran locally. Doubling both grid dimensions multiplies the number of cells by about four at fixed order.
 
@@ -20,7 +20,7 @@ BDSSV24-NLO uses the authors' data-version 1 release. The required file pattern 
 
 ## Commands executed for the scientific runs
 
-The following assignments reproduce the paths used on the review machine. Replace them with local paths on another system. Create `../evidence` first. In a fresh regeneration checkout move the shipped Phase II outputs aside and create the empty output root before starting.
+Set the interpreter and input paths for your installation. Create `../evidence` first. In a fresh regeneration checkout move the shipped Phase II outputs aside and create the empty output root before starting.
 
 ```sh
 PY=python
@@ -33,7 +33,7 @@ export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 mkdir -p ../evidence results/phase2
 "$PY" scripts/run_validation.py --profile full --output-root ../evidence/formal
 "$PY" -m unittest discover -s tests -v
-"$PY" -m nuclear_model.validate --profile nuclear_model --jam-repo "$JAM" --review results/nuclear_model/review --output-root ../evidence/phaseI
+"$PY" -m nuclear_model.validate --profile nuclear_model --jam-repo "$JAM" --distributions results/nuclear_model/distributions --output-root ../evidence/phaseI
 "$PY" -m phase2.coefficients ../sources/2402.17556/draft_final.tex phase2/pvglue24.json
 "$LHAPY" -m phase2.digitize ../sources
 "$PY" -m phase2.source_checks

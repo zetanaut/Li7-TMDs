@@ -1,6 +1,6 @@
 # Gluon Born hard response
 
-For the independent spinor comparison, complete gluon response catalogue, and dense scan, see [gluon process validation](gluon-processes.md). The source Born trace and physical amplitude-first current require opposite lepton-index ordering. The corrected physical-helicity comparison and old-order negative control are documented in the [convention closure review](convention-closure.md).
+For the independent spinor comparison, complete gluon response catalogue, and dense scan, see [gluon process validation](gluon-processes.md). The source Born trace and physical amplitude-first current require opposite lepton-index ordering. The corrected physical-helicity comparison and old-order negative control are documented in the [current-index conventions](convention-closure.md).
 
 The numerical program evaluates a specified Born analyzer for γ* g → Q Q̄, embedded in ℓ + g → ℓ′ + Q + Q̄. An incoming physical gluon has a 2 × 2 transverse polarization density matrix, so the hard process can resolve its trace, circular, and two linear-polarization components. This is a process-specific Born response, not a universal hard factor for every gluon-TMD observable.
 
@@ -21,7 +21,7 @@ The program sums final heavy-quark spin with `(slash(p1)+mQ)` and `(slash(p2)−
 
 \[\mathrm{rate}=\operatorname{Tr}(B D_g).\]
 
-With the stated conjugate-amplitude-first gluon correlator index order, this contraction fixes the gluon-side signs. The physical Born matrix contracts the retained source tensor as `L_source[nu,mu]` with the amplitude-first heavy trace. Independent electron amplitudes check the helicity sign; see the [ordered-current review](convention-closure.md).
+With the stated conjugate-amplitude-first gluon correlator index order, this contraction fixes the gluon-side signs. The physical Born matrix contracts the retained source tensor as `L_source[nu,mu]` with the amplitude-first heavy trace. Independent electron amplitudes check the helicity sign; see the [ordered-current conventions](convention-closure.md).
 
 The code defines the four real analyzer coefficients
 

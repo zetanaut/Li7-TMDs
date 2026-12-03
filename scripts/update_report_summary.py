@@ -30,7 +30,7 @@ def render_summary(run_dir: Path) -> str:
     lines = [
         '# Generated result summary', '',
         (f"This page describes the **{manifest['profile']} profile**. "
-         + ('The declared executable program passed with corrected physical Born current-index agreement; this scientific record grants no deployment permission. Any publication approval is a separate commit-scoped workflow invocation.'
+         + ('The declared executable program passed with corrected physical Born current-index agreement.'
             if manifest['profile']=='full' else
             'The declared executable program passed; analytical QCD inputs and excluded dynamic calculations remain separate.'
             if manifest['profile'] in ('limits-positivity','full') else
@@ -104,7 +104,7 @@ def render_summary(run_dir: Path) -> str:
                   'PT algebra conditional on the stated field/link transformation. '
                   'They do not establish QCD factorization or an evolution kernel.', '']
         for process,ids in (('SIDIS',sidis),('DY',dy)):
-            lines += [f'### {process} reviewed response rows', '',
+            lines += [f'### {process} response rows', '',
                       '| Row ID | Target `(K,m)` | Projection | Orbital rank | Weight | Phase `(recoil,target,lepton)` | Sign | Max integral residual |',
                       '|---|---|---|---:|---|---|---:|---:|']
             for check_id in ids:
@@ -189,8 +189,7 @@ def render_summary(run_dir: Path) -> str:
         born=current['born_cases'][1]
         lines += ['', '## Corrected current ordering', '',
                   f"Diagnostic execution: `{review['computational_execution_status']}`. "
-                  f"Corrected physical/source Born agreement: `{review['source_formula_agreement_status']}`. "
-                  f"Publication eligibility: `{review['publication_eligibility']}`.", '',
+                  f"Corrected physical/source Born agreement: `{review['source_formula_agreement_status']}`.", '',
                   'The spinor is an eigenstate of helicity along its own momentum. Its '
                   'amplitude-first current is the transpose of the source lepton tensor at '
                   'the same helicity. The corrected Born trace contracts L_source[nu,mu], whereas the '
@@ -206,8 +205,7 @@ def render_summary(run_dir: Path) -> str:
                   'partial transpose and a factor of two; that map preserves coefficient rank '
                   'but cannot certify physical PSD. Exact Bell and finite-kT controls reject '
                   'positivity transfer by partial transpose.', '',
-                  'The corrected manuscript copy is external to this repository. The historical '
-                  'wrong-order comparison remains a negative regression. This scientific record alone grants no deployment permission.', '']
+                  'The historical wrong-order comparison is retained as a negative control.', '']
     return '\n'.join(lines)
 
 

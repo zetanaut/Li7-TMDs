@@ -1,8 +1,10 @@
-# Li7-TMDs
+# Quark and gluon TMDs of polarized lithium-7
 
-This site explains the executable checks of spin-3/2 target-polarization algebra, leading-twist quark and gluon tensor bases, a selected electromagnetic SIDIS trace, and a Born-level gluon hard response. The [canonical lithium-7 model](li7-model.md) supplies numerical estimates of the incoming-target octupoles. The algebraic target-spin basis is general to spin 3/2.
+A polarized lithium-7 nucleus has spin 3/2. Its rank-three polarization gives access to octupole distributions in addition to the unpolarized, vector, and quadrupole terms. This repository contains the quark and gluon transverse-momentum-dependent (TMD) calculations, their numerical tables, and the checks of the underlying spin algebra.
 
-The run-scoped `baseline` profile verifies the historical calculations. The cumulative profiles add independent finite-dimensional, process, and limit checks. The `full` profile executes the declared finite computational program and the [convention closure review](convention-closure.md). The author-approved Born index correction is included. Deployment requires separate exact-commit approval after full validation.
+**[Lithium-7 TMD results](li7-model.md)** · [Data and reproduction commands](https://github.com/zetanaut/Li7-TMDs/tree/main/models/lithium7) · [Technical companion (PDF)](https://github.com/zetanaut/Li7-TMDs/blob/main/technical-companion/technical_companion.pdf)
+
+The canonical impulse model predicts opposite signs for the valence-quark and gluon longitudinal helicity octupoles at x̄ = 0.30 and kₜ = 0.45 GeV. The ratio g₃₀/f₀₀ is −0.0001845 for valence u, −0.0006083 for valence d, and +0.0007255 for gluons at their respective model scales.
 
 The independent coefficient count is **32 quark and 32 gluon coefficients** per specified flavor and gauge-link/color class. In either sector the ranks K = 0, 1, 2, 3 contribute 2, 6, 10, and 14 coefficients. The new spin-3/2 sector is the rank-3 octupole.
 

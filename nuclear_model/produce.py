@@ -1,4 +1,4 @@
-"""Generate first-review distributions, replica spreads and individual-input attribution."""
+"""Generate nuclear distributions, replica spreads and individual-input attribution."""
 import argparse
 import csv
 from dataclasses import replace

@@ -39,7 +39,7 @@ def main(folder):
         assert [len(rows),len(ok),counts(rows),counts(ok)]==[int(a[k]) for k in ('octupole_rows','passing_rows','grid_cells','passing_cells')]
     assert len(ref)==len({key(r) for r in ref})==168 and len(groups)==len(coverage)==20
     hashes={f:hashlib.sha256((folder/f).read_bytes()).hexdigest() for f in ('benchmark_octupoles.csv','coverage.csv')}
-    (OUT/'handoff_check.json').write_text(json.dumps(dict(benchmark_rows=len(ref),coverage_groups=len(coverage),
+    (OUT/'benchmark_check.json').write_text(json.dumps(dict(benchmark_rows=len(ref),coverage_groups=len(coverage),
                max_abs_numeric_difference=err,sha256=hashes),indent=2)+'\n')
 
 

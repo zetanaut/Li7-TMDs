@@ -1,10 +1,10 @@
-# Lithium-7 octupole model review · Phase II-R
+# Restricted gluon model and lithium-7 octupoles
 
-Start with **SCIENTIFIC_SUMMARY.md**. The numerical benchmark is **results/phase2_recovery/representative.csv** and the figures are **results/phase2_recovery/octupoles.pdf**. **SOURCE_ISSUE.md** gives the two published expressions and reproducible residuals. See **pass_fail.csv** for acceptance decisions and the final validation manifest in the ZIP for the formal profile.
+The [scientific summary](SCIENTIFIC_SUMMARY.md) explains the [numerical benchmark](../results/phase2_recovery/representative.csv). The [source comparison](SOURCE_ISSUE.md) gives the two linearity expressions and their residuals.
 
 ## Reproduction
 
-Use the Phase II repository at base commit `8704c158cf3e993e3ba28c87ed8e88f449fb6c2c` with the source and result changes in this review. The ZIP preserves repository-relative paths. REVIEW_COMMIT.txt identifies the finished revision. Existing grids and the Phase I fixtures are available through the base commit. From the repository root, with its Python 3.11 environment, NumPy, SciPy, SymPy and Matplotlib installed, run the following. The journal digitizer additionally uses PyMuPDF and the exact publisher PDF identified in provenance.json.
+Run from the repository root with the model dependencies installed. The figure digitizer also uses PyMuPDF and the publisher PDF identified in the source provenance.
 
 ```sh
 export PYTHONPATH=src:.

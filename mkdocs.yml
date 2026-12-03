@@ -12,7 +12,8 @@ markdown_extensions:
       generic: true
 nav:
   - Home: index.md
-  - Lithium-7 numerical model: li7-model.md
+  - Lithium-7 TMD results: li7-model.md
+  - Technical companion (PDF): https://github.com/zetanaut/Li7-TMDs/blob/main/technical-companion/technical_companion.pdf
   - Physics overview: physics-overview.md
   - Spin-3/2 polarization: spin32-polarization.md
   - 2D transverse STF tensors: transverse-stf.md
@@ -27,7 +28,7 @@ nav:
   - Gluon process validation: gluon-processes.md
   - Limits and conditional positivity: limits-positivity.md
   - Conventions: conventions.md
-  - Convention closure review: convention-closure.md
+  - Current and index conventions: convention-closure.md
   - Reproducing results: reproducing-results.md
   - Generated result summary: generated-results.md
 extra_javascript:

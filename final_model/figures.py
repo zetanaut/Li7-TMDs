@@ -1,4 +1,4 @@
-"""Publication review panels. Plot only grid cells used in the tabulated estimates."""
+"""Model response panels. Plot only grid cells used in the tabulated estimates."""
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')

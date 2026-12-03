@@ -2,7 +2,7 @@
  "phaseI_commit": "6831a3c715553a7576c5f0e09aa90f04efbbb789",
  "phaseI_grid_sha256": "dee6fbe2c91b19a168b606f58d47ec1b7499033fb2763ef758709819f98ae577",
  "jam22_revision": "2d601943b003ab03d261d492b565c1ebf54d07cc",
- "jam22_input_hashes": "results/nuclear_model/review/manifest.json",
+ "jam22_input_hashes": "results/nuclear_model/distributions/manifest.json",
  "jam3d_parameters": "29b4b3515c429512ab7cdbc1db6ebc3ff2b741dc",
  "jam3d_grid_revision": "3717fe101f6d7d4fb403c7256e3ca10de57b3e5f",
  "scientific_python": "3.11.15",

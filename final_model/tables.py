@@ -1,4 +1,4 @@
-"""Derive review columns without changing a reviewed coefficient or mask."""
+"""Derive benchmark columns from archived coefficients and masks."""
 import csv
 import math
 from pathlib import Path

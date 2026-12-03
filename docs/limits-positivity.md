@@ -1,6 +1,6 @@
 # Collinear limits, Fourier tensors, local moments, and positivity
 
-The `limits-positivity` and `full` profiles execute the finite calculations described here. The current corrected Le–Keller manuscript is identified by SHA-256 `7436c7b7dab536999f7caf42af54c5820fa474ca81ab4ff8e4cf15259c9a24ee`. The pre-correction version (`3b5aaff51a77932ad561c1137a6d1bb5f0e4c60353add1d6f9034f2d7e2b892d`) was used for the historical limit checks; the author-approved correction changed only the Born current-index contraction, leaving the limit and positivity formulas unchanged. Validation runs use the compact source definitions encoded in this repository; they do not read either external manuscript.
+The `limits-positivity` and `full` profiles evaluate the finite calculations below from the definitions encoded in the repository.
 
 ## Angular projection and the straight link
 
@@ -38,6 +38,6 @@ Pairwise minors are insufficient: the exact matrix with diagonal 1 and off-diago
 
 ## Analytical scope
 
-The finite checks condition on the stated straight-link transformation, renormalized local-operator identification, suitable moment convergence, and a positive spectral prescription where positivity is invoked. They do not calculate QCD matching or evolution kernels, Wilson-line matrix elements, a factorization theorem, nuclear distributions, or experimental sensitivity. A passing computational profile means the declared executable claims ran; it does not settle these analytical inputs or authorize publication.
+The finite checks condition on the stated straight-link transformation, renormalized local-operator identification, suitable moment convergence, and a positive spectral prescription where positivity is invoked. They do not calculate QCD matching or evolution kernels, Wilson-line matrix elements, a factorization theorem, nuclear distributions, or experimental sensitivity. A passing computational profile means the declared executable claims ran; it does not settle these analytical inputs.
 
 See the [generated result summary](generated-results.md) for the actual run-specific counts, errors, certificate outcomes, and provenance.

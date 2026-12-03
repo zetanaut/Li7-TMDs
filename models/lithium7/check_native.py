@@ -1,4 +1,4 @@
-"""Evaluate the three native tree densities and compare all projections with the review grid."""
+"""Evaluate the three native tree densities and compare all projections with the reference grid."""
 import argparse
 import csv
 import json

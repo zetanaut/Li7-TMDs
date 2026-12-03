@@ -1,4 +1,4 @@
-"""Build the valence difference, scenario benchmark and review checks from released coefficients."""
+"""Build the valence difference, scenario benchmark and benchmark checks from released coefficients."""
 import csv
 from collections import defaultdict
 from pathlib import Path

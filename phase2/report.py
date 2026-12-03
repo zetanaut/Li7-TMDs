@@ -1,4 +1,4 @@
-"""Human-readable tables and signed review figures, using only saved observables."""
+"""Human-readable tables and signed response figures, using only saved observables."""
 import csv,gzip
 from collections import defaultdict
 from pathlib import Path

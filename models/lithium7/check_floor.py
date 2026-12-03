@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 from phase2.convolution import direct
 from phase2.production import MODEL
-from .dense_prd import Gluon
+from .dense import Gluon
 
 
 def density_pair(x):

@@ -258,7 +258,7 @@ class EvidenceTests(unittest.TestCase):
         self.assert_rejected(folder, 'run is INCOMPLETE/MISSING')
 
     def test_public_scope_filters_handoff_artifacts(self):
-        for path in ('reference/spin32_tmd_prd.tex', 'assets/manuscript/figure.png',
+        for path in ('reference/spin32_tmd.tex', 'assets/manuscript/figure.png',
                      'docs/handoff.zip', 'site-copy.tar.gz', 'notes/CODEX_prompt.txt'):
             self.assertTrue(forbidden(path), path)
         self.assertTrue(forbidden('sitemap.xml.gz'))

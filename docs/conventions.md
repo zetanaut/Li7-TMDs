@@ -12,7 +12,7 @@
 
 ## Source-to-code convention map
 
-The current submission-review source is *Octupole parton structure of spin-3/2 targets* by Brandon B. Le and Dustin Keller. Equation labels below identify definitions; the normal test run does not read the manuscript.
+The equation labels map the definitions used by the code to the [technical companion by Brandon B. Le and Dustin Keller](https://github.com/zetanaut/Li7-TMDs/blob/main/technical-companion/technical_companion.pdf).
 
 | Source definition | Implemented mapping and current limit |
 |---|---|

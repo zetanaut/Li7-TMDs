@@ -1,4 +1,4 @@
-"""Export all 32 coarse coefficients and both staple orientations from the review archive."""
+"""Export all 32 coarse coefficients and both staple orientations from the coefficient archive."""
 import argparse
 import csv
 from collections import defaultdict

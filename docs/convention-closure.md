@@ -1,6 +1,6 @@
 # Ordered currents and joint-matrix closure
 
-The author-approved checkpoint-7 correction replaces the Born lepton-index contraction while retaining the source's plus-i tensor and the physical spinor label. The immutable pre-correction source and the corrected manuscript copy are held outside this repository. The old literal mismatch remains an expected negative regression.
+The Born contraction uses the physical spinor helicity label and the plus-i lepton tensor. The validation includes the opposite current-index ordering as a negative control.
 
 ## Physical electron and lepton indices
 
@@ -35,4 +35,4 @@ The auxiliary map is consumed by the foundation parity, rotation, coefficient-ra
 
 ## Evidence status
 
-The `full` profile requires current and trace agreement, the legacy mismatch negative control, and the source/auxiliary partial-transpose checks. A complete current run can establish `READY_FOR_PUBLICATION_REVIEW`; its scientific record grants no standing deployment permission. Publication requires a separate exact-commit workflow approval. Validation is offline and does not read the external manuscript.
+The `full` profile requires current and trace agreement, the legacy mismatch negative control, and the source/auxiliary partial-transpose checks.

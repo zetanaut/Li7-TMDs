@@ -52,7 +52,7 @@ def studies(repo):
     b=JamGrid(repo);ens=JamGrid(repo,range(96));backend=MinimalOperators(b)
     ref=MODEL
     k=.45;x=.3
-    phase1=np.load('results/nuclear_model/review/grid.npz')
+    phase1=np.load('results/nuclear_model/distributions/grid.npz')
     baseline={}
     for mode in ('frozen','smeared','recoil'):
         i=list(phase1['modes']).index(mode);j=list(phase1['scenarios']).index('plus')
