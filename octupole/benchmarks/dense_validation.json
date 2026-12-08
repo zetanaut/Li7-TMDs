@@ -1,0 +1,213 @@
+{
+  "paired_rows": 466560,
+  "anchor_rows_verified": 1792,
+  "unique_kinematic_cells": 486,
+  "direct_k_slice_points": 84,
+  "direct_x_slice_points": 81,
+  "max_fraction_disagreement": 6.661338147750939e-16,
+  "central_octupole_counts": [
+    {
+      "flavor": "d",
+      "scenario": "signed",
+      "status": "axial_pretzelosity_zero",
+      "display_ok": 1,
+      "count": 486
+    },
+    {
+      "flavor": "d",
+      "scenario": "signed",
+      "status": "resolved_signed",
+      "display_ok": 1,
+      "count": 1458
+    },
+    {
+      "flavor": "d",
+      "scenario": "signed",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 4860
+    },
+    {
+      "flavor": "d",
+      "scenario": "tree",
+      "status": "axial_pretzelosity_zero",
+      "display_ok": 1,
+      "count": 486
+    },
+    {
+      "flavor": "d",
+      "scenario": "tree",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 4860
+    },
+    {
+      "flavor": "d",
+      "scenario": "tree",
+      "status": "tree_link_odd_zero",
+      "display_ok": 1,
+      "count": 1458
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.000",
+      "status": "dirac_angular_selection",
+      "display_ok": 1,
+      "count": 972
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.000",
+      "status": "resolved_signed",
+      "display_ok": 1,
+      "count": 3888
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.000",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 1944
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.207",
+      "status": "resolved_signed",
+      "display_ok": 1,
+      "count": 4852
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.207",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 1944
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.207",
+      "status": "unresolved",
+      "display_ok": 0,
+      "count": 8
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.414",
+      "status": "resolved_signed",
+      "display_ok": 1,
+      "count": 4853
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.414",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 1944
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=+0.414",
+      "status": "unresolved",
+      "display_ok": 0,
+      "count": 7
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=-0.207",
+      "status": "resolved_signed",
+      "display_ok": 1,
+      "count": 4852
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=-0.207",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 1944
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=-0.207",
+      "status": "unresolved",
+      "display_ok": 0,
+      "count": 8
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=-0.414",
+      "status": "resolved_signed",
+      "display_ok": 1,
+      "count": 4853
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=-0.414",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 1944
+    },
+    {
+      "flavor": "g",
+      "scenario": "cP=-0.414",
+      "status": "unresolved",
+      "display_ok": 0,
+      "count": 7
+    },
+    {
+      "flavor": "g",
+      "scenario": "tree",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 1944
+    },
+    {
+      "flavor": "g",
+      "scenario": "tree",
+      "status": "tree_link_odd_zero",
+      "display_ok": 1,
+      "count": 4860
+    },
+    {
+      "flavor": "u",
+      "scenario": "signed",
+      "status": "resolved_signed",
+      "display_ok": 1,
+      "count": 1457
+    },
+    {
+      "flavor": "u",
+      "scenario": "signed",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 5343
+    },
+    {
+      "flavor": "u",
+      "scenario": "signed",
+      "status": "unresolved",
+      "display_ok": 0,
+      "count": 4
+    },
+    {
+      "flavor": "u",
+      "scenario": "tree",
+      "status": "resolved_tree",
+      "display_ok": 1,
+      "count": 5343
+    },
+    {
+      "flavor": "u",
+      "scenario": "tree",
+      "status": "tree_link_odd_zero",
+      "display_ok": 1,
+      "count": 1458
+    },
+    {
+      "flavor": "u",
+      "scenario": "tree",
+      "status": "unresolved",
+      "display_ok": 0,
+      "count": 3
+    }
+  ]
+}

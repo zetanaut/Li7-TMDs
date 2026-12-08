@@ -17,6 +17,15 @@ jobs:
           (cd technical-companion && sha256sum -c SHA256SUMS)
           (cd models/lithium7 && sha256sum -c SHA256SUMS)
           PYTHONPATH=src:. python -m models.lithium7.check_native
+      - name: Check central Pauli traces, anchor coefficients and staple reversal
+        env:
+          PYTHONPATH: src:.
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          python validate_extension.py
+          python run_extension.py --anchors-only --output octupole/anchors
+          python octupole/check_extension.py
       - name: Execute complete same-revision validation
         shell: bash
         run: |

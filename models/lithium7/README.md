@@ -2,13 +2,17 @@
 
 The canonical model uses revision `83105b0fd22c6869b454210ebb35349f4d56b166` and the restricted-source inputs at `6b1882fa8679aa07fa7761ac996b4d481fc89e01`. The spin conventions follow revision `19fa1a9719ca71fe5325243cf695d2ded2d890b4`. [Plots and benchmark ratios](../../docs/li7-model.md)
 
+## Single-exchange octupole model
+
+The central Pauli rescattering extension supplies the two upper gluon linear-polarization branches and the signed valence-quark number octupoles. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](../../octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1)
+
 ## TMD figures and dense tables
 
 | Figure | Ordinate and slices |
 |---|---|
 | [Gluon helicity](figures/li7_gluon_helicity.pdf) | Four restricted-tree helicity amplitudes, x_A w versus k_T² and x̄ |
 | [Quark helicity](figures/li7_quark_helicity.pdf) | Four valence helicity amplitudes, x_A w at x̄=0.30 |
-| [Quark helicity flip](figures/li7_quark_octupoles.pdf) | Seven valence helicity-flip amplitudes, including the unresolved d fourth-order branch |
+| [Quark helicity flip](figures/li7_quark_octupoles.pdf) | Seven valence helicity-flip amplitudes, including the axial-spectator selection zero for the d fourth-order branch |
 | [Signed gluon Sivers](figures/li7_gluon_sivers_signed.pdf) | Three future-WW responses, 1,000 w / matched tree f₀₀. All change sign on staple reversal. |
 
 Vector PDFs and PNG previews share basenames. The two standalone theory figures retain the Born and spin-rotation conventions. The figure checksums identify the reference exports. [Raw native evaluations](plot_data/dense_curves.csv) · [Screened plot records](plot_data/dense_curves_screened.csv) · [Quadrupole and helicity checks](plot_data/quadrupole_reference.csv) · [Asset checksums](SHA256SUMS)

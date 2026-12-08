@@ -10,6 +10,10 @@ The canonical impulse model predicts opposite signs for the valence-quark and gl
 
 The results page shows the quark and gluon helicity distributions, the valence helicity-flip distributions, and the signed gluon Sivers response. The shaded areas show sensitivity to the nuclear oscillator width.
 
+## Single-exchange octupole model
+
+The central Pauli rescattering extension supplies the two upper gluon linear-polarization branches and the signed valence-quark number octupoles. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1)
+
 ## Spin algebra and response functions
 
 For each specified flavor and gauge-link/color structure there are 32 leading-twist quark coefficients and 32 gluon coefficients. In each sector, polarization ranks 0, 1, 2, and 3 contribute 2, 6, 10, and 14 coefficients. The technical companion by Brandon B. Le and Dustin Keller gives the conventions, response catalogs, and derivations. [Report and source](technical-companion/README.md) · [Quark basis](docs/quark-basis.md) · [Gluon basis](docs/gluon-basis.md)

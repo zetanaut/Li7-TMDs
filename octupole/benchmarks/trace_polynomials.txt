@@ -1,0 +1,18 @@
+dirac x 0 0 -4*ly*(M*x - M + X)
+dirac x 1 1 -4*ly*(x - 2)*(M*x - M + X)/x
+dirac x 0 1 4*lx*(M*x - M + X)/x
+dirac y 0 0 4*lx*(x - 2)*(M*x - M + X)/x
+dirac y 1 1 4*lx*(M*x - M + X)
+dirac y 0 1 -4*ly*(M*x - M + X)/x
+dirac z 0 0 4*ly*p*(x - 2)/x
+dirac z 1 1 4*ly*p*(x - 2)/x
+dirac z 0 1 0
+pauli x 0 0 -2*ly*(M**2*x**4 - 2*M**2*x**3 + M**2*x**2 + 2*M*X*x**3 - 2*M*X*x**2 + X**2*x**2 - 2*lx*p*x**2 + 6*lx*p*x - 4*lx*p - p**2*x**2 + 4*p**2*x - 4*p**2)/(M*x**2)
+pauli x 1 1 2*ly*(M**2*x**3 - 2*M**2*x**2 + M**2*x + 2*M*X*x**2 - 2*M*X*x + X**2*x - 2*lx*p*x + 2*lx*p - p**2*x)/(M*x)
+pauli x 0 1 2*(M**2*lx*x**4 - 2*M**2*lx*x**3 + M**2*lx*x**2 + 2*M*X*lx*x**3 - 2*M*X*lx*x**2 + X**2*lx*x**2 - lx**2*p*x**2 + 2*lx**2*p*x - lx*p**2*x**2 + 2*lx*p**2*x + ly**2*p*x**2 - 2*ly**2*p*x + 2*ly**2*p)/(M*x**2)
+pauli y 0 0 -2*(M**2*lx*x**4 - 2*M**2*lx*x**3 + M**2*lx*x**2 + 2*M*X*lx*x**3 - 2*M*X*lx*x**2 + X**2*lx*x**2 + lx**2*p*x**2 - 4*lx**2*p*x + 4*lx**2*p + lx*p**2*x**2 - 4*lx*p**2*x + 4*lx*p**2 - ly**2*p*x**2 + 2*ly**2*p*x)/(M*x**2)
+pauli y 1 1 2*(M**2*lx*x**3 - 2*M**2*lx*x**2 + M**2*lx*x + 2*M*X*lx*x**2 - 2*M*X*lx*x + X**2*lx*x + lx**2*p*x + lx*p**2*x - ly**2*p*x + 2*ly**2*p)/(M*x)
+pauli y 0 1 -2*ly*(M**2*x**4 - 2*M**2*x**3 + M**2*x**2 + 2*M*X*x**3 - 2*M*X*x**2 + X**2*x**2 + 2*lx*p*x**2 - 4*lx*p*x + 2*lx*p + p**2*x**2 - 2*p**2*x)/(M*x**2)
+pauli z 0 0 4*ly*(M*x - M + X)*(lx*x - lx + p*x - 2*p)/(M*x)
+pauli z 1 1 -4*ly*(M*x - M + X)*(lx*x - lx + p*x)/(M*x)
+pauli z 0 1 -2*(x - 1)*(lx**2 + 2*lx*p - ly**2)*(M*x - M + X)/(M*x)

@@ -1,0 +1,9 @@
+/anchors/
+/grid/
+/figures/
+/logs/
+/source_comparison/
+/*.csv
+/*.csv.gz
+/*.json
+/*.npz

@@ -8,6 +8,10 @@ The canonical impulse model predicts opposite signs for the valence-quark and gl
 
 The independent coefficient count is **32 quark and 32 gluon coefficients** per specified flavor and gauge-link/color class. In either sector the ranks K = 0, 1, 2, 3 contribute 2, 6, 10, and 14 coefficients. The new spin-3/2 sector is the rank-3 octupole.
 
+## Single-exchange octupole model
+
+The central Pauli rescattering extension supplies the two upper gluon linear-polarization branches and the signed valence-quark number octupoles. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](https://github.com/zetanaut/Li7-TMDs/tree/main/octupole) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1)
+
 ## Recommended reading/running order
 
 1. [Physics overview](physics-overview.md)
