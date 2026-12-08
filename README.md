@@ -12,7 +12,7 @@ The five publication figures show gluon and quark helicity, quark helicity flip,
 
 ## Single-exchange octupole model
 
-The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1)
+The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
 
 ## Spin algebra and response functions
 

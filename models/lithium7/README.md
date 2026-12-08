@@ -4,7 +4,7 @@ The lithium-7 calculation convolves a harmonic-oscillator shell-model density wi
 
 ## Single-exchange octupole model
 
-The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](../../octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1)
+The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](../../octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
 
 The current gluon calculation uses the direct cut trace and the restricted Table VII convention at zero Pauli coupling. The native BCR proton up- and down-valence integrals of 1.84313 and 0.77440 give lithium counts of 8.62699 and 9.69572. Absolute densities and the matching flavor denominators retain these nuclear weights. [Source comparisons and normalization](../../octupole/physics.md)
 
@@ -42,7 +42,7 @@ In the Python 3.11 model environment, install `models/lithium7/requirements.txt`
 python models/lithium7/physical_checks/reproduce_physical_checks.py . --output-dir li7-run/physical_checks --check all
 ```
 
-The figure command reads the three packaged tables. The physical check evaluates the four nuclear-motion settings and repeats the sampled helicity peak at two quadrature orders. [Publication figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1)
+The figure command reads the three packaged tables. The physical check evaluates the four nuclear-motion settings and repeats the sampled helicity peak at two quadrature orders. [Publication figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
 
 ## Native nuclear motion
 

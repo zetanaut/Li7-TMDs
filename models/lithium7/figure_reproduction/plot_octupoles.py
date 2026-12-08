@@ -262,7 +262,7 @@ def combined_number(table):
     fig, axes = plt.subplots(3, 3, figsize=(6.8, 6.25))
     fig.subplots_adjust(left=.115, right=.98, top=.87, bottom=.205,
                         hspace=.57, wspace=.47)
-    header(fig, "Number octupoles of lithium-7",
+    header(fig, "Octupole TMDs for unpolarized partons in lithium-7",
            r"$\bar{x}=0.30$; gluons: $Q=1.64$ GeV; quarks: $Q^2=0.30$ GeV$^2$")
     fig.supylabel(r"$x_A w_\nu$ [GeV$^{-2}$]", x=.012, y=.54, fontsize=9)
     for row, flavor in enumerate(("g", "u", "d")):

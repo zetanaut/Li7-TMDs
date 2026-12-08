@@ -4,13 +4,16 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 FORBIDDEN_SUFFIXES = ('.tex', '.bib', '.pdf', '.zip', '.tar', '.tgz', '.gz', '.7z')
 FORBIDDEN_PARTS = ('reference', 'instructions', 'handoff', 'manuscript', 'transcript')
-FORBIDDEN_NAMES = ('codex_', 'prompt', 'chat_export')
+FORBIDDEN_NAMES = ('prompt', 'chat_export')
+# Code-tool exports use markers such as codegen_ and codecheck_ in filenames.
+CODE_TOOL_MARKER = re.compile(r'code[a-z]+_')
 
 
 def forbidden(path: str, *, site: bool = False) -> bool:
@@ -20,7 +23,8 @@ def forbidden(path: str, *, site: bool = False) -> bool:
         return False
     return (low.endswith(FORBIDDEN_SUFFIXES) or
             any(part.lower() in FORBIDDEN_PARTS for part in parts) or
-            any(token in low for token in FORBIDDEN_NAMES))
+            any(token in low for token in FORBIDDEN_NAMES) or
+            CODE_TOOL_MARKER.search(low) is not None)
 
 
 def forbidden_bytes(data: bytes) -> bool:

@@ -18,11 +18,11 @@ The gluon extension uses restricted replica-11 emission at $Q=1.64$ GeV, with κ
 
 The unit-Pauli interference is evaluated at 1 GeV² and scales linearly with the numerical coupling expressed in GeV².
 
-The BCR08 quark calculation keeps its native $Q^2=0.30$ GeV² and figure-calibrated coupling. All three octupole TMDs for unpolarized valence quarks resolve at the seven anchors. Term ablation identifies the down-valence fourth-order helicity-flip branch as an axial-spectator selection zero. At full positive benchmark coupling, 20 of 25 constituent gluon matrices have a negative eigenvalue. The single-exchange results carry that spectral limitation. [Derivation and spectral scan](https://github.com/zetanaut/Li7-TMDs/blob/main/octupole/physics.md) · [Numerical tables and figure atlas](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1)
+The BCR08 quark calculation keeps its native $Q^2=0.30$ GeV² and figure-calibrated coupling. All three octupole TMDs for unpolarized valence quarks resolve at the seven anchors. Term ablation identifies the down-valence fourth-order helicity-flip branch as an axial-spectator selection zero. At full positive benchmark coupling, 20 of 25 constituent gluon matrices have a negative eigenvalue. The single-exchange results carry that spectral limitation. [Derivation and spectral scan](https://github.com/zetanaut/Li7-TMDs/blob/main/octupole/physics.md) · [Numerical tables and figure atlas](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
 
 ## Publication figures
 
-The five density figures show x_A w in GeV⁻². [Vector figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1) Shading spans the three oscillator widths 0.09, 0.11, and 0.13 GeV where all three calculations pass at x̄ = 0.30. Lines join adjacent accepted samples.
+The five density figures show x_A w in GeV⁻². [Vector figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2) Shading spans the three oscillator widths 0.09, 0.11, and 0.13 GeV where all three calculations pass at x̄ = 0.30. Lines join adjacent accepted samples.
 
 ### Gluon helicity
 
@@ -46,13 +46,13 @@ Seven helicity-flip structures are shown for each flavor. The down-valence upper
 
 ![Gluon linear polarization in polarized lithium-7](https://raw.githubusercontent.com/zetanaut/Li7-TMDs/main/models/lithium7/figures/li7_gluon_linear_octupoles_prd.png)
 
-Seven linear-polarization octupoles at five rescattering couplings. [Vector PDF](https://github.com/zetanaut/Li7-TMDs/releases/download/octupole-v1.0.1/li7_gluon_linear_octupoles_prd.pdf)
+Seven linear-polarization octupoles at five rescattering couplings. [Vector PDF](https://github.com/zetanaut/Li7-TMDs/releases/download/octupole-v1.0.2/li7_gluon_linear_octupoles_prd.pdf)
 
 ### Unpolarized gluons and valence quarks
 
 ![Unpolarized gluons and valence quarks in polarized lithium-7](https://raw.githubusercontent.com/zetanaut/Li7-TMDs/main/models/lithium7/figures/li7_number_octupoles.png)
 
-The f31, f32 and f33 responses for gluons, up valence and down valence. [Vector PDF](https://github.com/zetanaut/Li7-TMDs/releases/download/octupole-v1.0.1/li7_number_octupoles.pdf)
+The f31, f32 and f33 responses for gluons, up valence and down valence. [Vector PDF](https://github.com/zetanaut/Li7-TMDs/releases/download/octupole-v1.0.2/li7_number_octupoles.pdf)
 
 ## Restricted-model control: signed gluon Sivers response
 
