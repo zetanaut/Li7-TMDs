@@ -1,0 +1,54 @@
+[
+  {
+    "flavor": "u",
+    "xbar": 0.6,
+    "k_GeV": 0.25,
+    "width_GeV": 0.11,
+    "Q_GeV": 0.5477225575051661,
+    "order": "(36, 24, 24)",
+    "tree_f00": 11.015581901154007,
+    "g31_weighted": -0.3737051534702736,
+    "g31_ratio": -0.03392513957261974,
+    "tree_nuclear_min_eigenvalue": 4.24416740976266,
+    "signed_nuclear_min_eigenvalue": 3.667311600206574
+  },
+  {
+    "flavor": "d",
+    "xbar": 0.6,
+    "k_GeV": 0.25,
+    "width_GeV": 0.11,
+    "Q_GeV": 0.5477225575051661,
+    "order": "(36, 24, 24)",
+    "tree_f00": 13.00405300797911,
+    "g31_weighted": 0.04683635627404715,
+    "g31_ratio": 0.0036016737432021384,
+    "tree_nuclear_min_eigenvalue": 6.151569292619765,
+    "signed_nuclear_min_eigenvalue": 5.504658718854818
+  },
+  {
+    "flavor": "u",
+    "xbar": 0.6,
+    "k_GeV": 0.25,
+    "width_GeV": 0.11,
+    "Q_GeV": 0.5477225575051661,
+    "order": "(44, 30, 32)",
+    "tree_f00": 11.015581900369853,
+    "g31_weighted": -0.3737051530886105,
+    "g31_ratio": -0.03392513954038717,
+    "tree_nuclear_min_eigenvalue": 4.2441674093679875,
+    "signed_nuclear_min_eigenvalue": 3.6673115998327797
+  },
+  {
+    "flavor": "d",
+    "xbar": 0.6,
+    "k_GeV": 0.25,
+    "width_GeV": 0.11,
+    "Q_GeV": 0.5477225575051661,
+    "order": "(44, 30, 32)",
+    "tree_f00": 13.004053005344494,
+    "g31_weighted": 0.04683635582981041,
+    "g31_ratio": 0.00360167370977043,
+    "tree_nuclear_min_eigenvalue": 6.151569290982342,
+    "signed_nuclear_min_eigenvalue": 5.5046587171758325
+  }
+]

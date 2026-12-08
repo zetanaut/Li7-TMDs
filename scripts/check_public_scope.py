@@ -1,4 +1,4 @@
-"""Reject manuscript, handoff, and agent artifacts in Git or a built site."""
+"""Reject manuscripts and private workflow artifacts in Git or a built site."""
 from __future__ import annotations
 import argparse
 import hashlib
@@ -33,7 +33,7 @@ def forbidden_bytes(data: bytes) -> bool:
 
 
 # Exact public artifacts only. The upstream author-uploaded PDF keeps its existing
-# revision. Numerical arrays, tables and the four article panels are checked by hash.
+# revision. Numerical arrays, tables and approved figures are checked by hash.
 PUBLIC_BINARY_PATHS = {
     'Li7_TMDs.pdf',
     *('technical-companion/' + name for name in (
@@ -44,7 +44,10 @@ PUBLIC_BINARY_PATHS = {
     *('models/lithium7/figures/' + name + '.pdf' for name in (
         'li7_gluon_helicity', 'li7_quark_helicity',
         'li7_quark_octupoles', 'li7_gluon_sivers_signed',
-        'born_analyzers', 'octupole_rotation')),
+        'born_analyzers', 'octupole_rotation',
+        'li7_gluon_linear_octupoles_prd', 'li7_number_octupoles')),
+    *('models/lithium7/figure_reproduction/data/' + name for name in (
+        'dense_curves.csv.gz', 'octupoles.csv.gz', 'octupole_x030.csv.gz')),
 }
 
 

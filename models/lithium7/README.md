@@ -1,10 +1,12 @@
 # Lithium-7 model and reproduction
 
-The canonical model uses revision `83105b0fd22c6869b454210ebb35349f4d56b166` and the restricted-source inputs at `6b1882fa8679aa07fa7761ac996b4d481fc89e01`. The spin conventions follow revision `19fa1a9719ca71fe5325243cf695d2ded2d890b4`. [Plots and benchmark ratios](../../docs/li7-model.md)
+The lithium-7 calculation convolves a harmonic-oscillator shell-model density with native spectator-model TMDs for valence quarks and gluons. A proton in the p shell carries the nuclear polarization. The valence sector uses the Bacchetta–Conti–Radici model. The gluon sector uses restricted spectator emission and an independent Pauli coupling at the rescattering vertex. [Plots and benchmarks](../../docs/li7-model.md) · [Spin conventions](../../technical-companion/README.md) · [Model derivation](../../octupole/physics.md)
 
 ## Single-exchange octupole model
 
-The central Pauli rescattering extension supplies the two upper gluon linear-polarization branches and the signed valence-quark number octupoles. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](../../octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1)
+The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](../../octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1)
+
+The current gluon calculation uses the direct cut trace and the restricted Table VII convention at zero Pauli coupling. The native BCR proton up- and down-valence integrals of 1.84313 and 0.77440 give lithium counts of 8.62699 and 9.69572. Absolute densities and the matching flavor denominators retain these nuclear weights. [Source comparisons and normalization](../../octupole/physics.md)
 
 ## TMD figures and dense tables
 
@@ -13,15 +15,40 @@ The central Pauli rescattering extension supplies the two upper gluon linear-pol
 | [Gluon helicity](figures/li7_gluon_helicity.pdf) | Four restricted-tree helicity amplitudes, x_A w versus k_T² and x̄ |
 | [Quark helicity](figures/li7_quark_helicity.pdf) | Four valence helicity amplitudes, x_A w at x̄=0.30 |
 | [Quark helicity flip](figures/li7_quark_octupoles.pdf) | Seven valence helicity-flip amplitudes, including the axial-spectator selection zero for the d fourth-order branch |
+| [Gluon linear polarization](figures/li7_gluon_linear_octupoles_prd.pdf) | Seven linear-polarization octupoles at five rescattering couplings. |
+| [Unpolarized gluons and valence quarks](figures/li7_number_octupoles.pdf) | The f31, f32 and f33 responses for gluons, up valence and down valence. |
+
+The signed Sivers response is a separate restricted-model diagnostic.
+
+| Control | Ordinate |
+|---|---|
 | [Signed gluon Sivers](figures/li7_gluon_sivers_signed.pdf) | Three future-WW responses, 1,000 w / matched tree f₀₀. All change sign on staple reversal. |
 
 Vector PDFs and PNG previews share basenames. The two standalone theory figures retain the Born and spin-rotation conventions. The figure checksums identify the reference exports. [Raw native evaluations](plot_data/dense_curves.csv) · [Screened plot records](plot_data/dense_curves_screened.csv) · [Quadrupole and helicity checks](plot_data/quadrupole_reference.csv) · [Asset checksums](SHA256SUMS)
 
 The density panels use x_A w in GeV⁻² with x_A=x̄/7 and w=cₙ(k_T/M_A)ⁿ C. The gluon columns fix x̄ at 0.12, 0.30 and 0.45 or k_T at 0.16, 0.45 and 0.80 GeV. At x̄=0.30 the shaded envelope uses aₛ=aₚ=0.09, 0.11, 0.13 GeV wherever all three widths pass. The width variation measures nuclear model sensitivity. A gap indicates a rejected sample. Lines join adjacent directly calculated points in the same accepted segment.
 
-The published raw dense schema contains numerical projections from each operator used to build a curve. Only g helicity is used from the tree gluon operator and only the three f number octupoles from its Sivers extension. For channel availability, exact model zeros, original coefficient status, both staples and all 32 coefficients use the archived coarse tables below. A numerical zero in an unused dense projection carries no additional physical claim.
+The published raw dense schema contains numerical projections from each operator used to build a curve. Only g helicity is used from the tree gluon operator and only the three f octupoles for unpolarized gluons from its Sivers extension. For channel availability, exact model zeros, original coefficient status, both staples and all 32 coefficients use the archived coarse tables below. A numerical zero in an unused dense projection carries no additional physical claim.
 
-## Native model and coarse data
+From the repository root, install `models/lithium7/figure_reproduction/requirements.txt` in a separate plotting environment, then run
+
+```sh
+python models/lithium7/figure_reproduction/reproduce_figures.py
+```
+
+In the Python 3.11 model environment, install `models/lithium7/requirements.txt` and run
+
+```sh
+python models/lithium7/physical_checks/reproduce_physical_checks.py . --output-dir li7-run/physical_checks --check all
+```
+
+The figure command reads the three packaged tables. The physical check evaluates the four nuclear-motion settings and repeats the sampled helicity peak at two quadrature orders. [Publication figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1)
+
+## Native nuclear motion
+
+At x̄ = 0.30, k_T = 0.45 GeV and width 0.11 GeV, longitudinal recoil alone gives gluon w(g31) = 0.0120858117913 GeV⁻². Shifting the transverse argument alone gives 0.000832294057124 GeV⁻². Applying both gives 0.000983386085900 GeV⁻². Freezing both leaves a residual of −9.94 × 10⁻¹⁶ GeV⁻². All four calculations use the same nuclear spin-orbital density. Recoil changes the sampled longitudinal fraction, while transverse motion shifts the parton momentum by −x_N p_T. The responses are per unit target component and do not add linearly. Their tree denominators also vary. The separate peak check gives an up-valence g31/f00 of −0.03392514 at the original sampled point (0.60, 0.25 GeV). The newer dense fraction slices extend to 0.45. [Switch definitions and comparison tolerances](https://github.com/zetanaut/Li7-TMDs/tree/main/models/lithium7/physical_checks) · [384 native-motion coefficients](https://github.com/zetanaut/Li7-TMDs/blob/main/models/lithium7/physical_checks/expected/native_motion_ablation.csv)
+
+## Restricted-model inputs and coarse data
 
 | Use | Model | Scale and staple |
 |---|---|---|
@@ -31,7 +58,7 @@ The published raw dense schema contains numerical projections from each operator
 | Main signed diagnostic | R1-Sivers-v1 | WW, matching restricted tree denominator |
 | Secondary | A-PVGlue20-v1 (even), A-BCR08-v1, R1-Table7-v1, R1-Eq42-v1 | Native scales; the two linearity expressions are a source sensitivity |
 
-The native quark and gluon models are calculated at different scales. The source and normalization registry is in [phase2/INPUTS.md](../../phase2/INPUTS.md). The [32-slot table](../../results/phase2_recovery/coefficients.csv) contains the raw coefficient, physical weighted harmonic, f00, resolved ratio, absolute integration error, resolution status and spectral/coverage flags. Use `export_coefficients` below for both staples. Its `audit_link` identifies the orientation on which the archived matrix audit was performed. New signed ratios and exact zero labels are in the [derived 14-slot table](../../results/final_model/octupoles.csv). See the [benchmark interpretation](../../final_model/SCIENTIFIC_SUMMARY.md) and [spin-one comparison](deuteron.md).
+The native quark and gluon models are calculated at different scales. The source and normalization registry is in [phase2/INPUTS.md](../../phase2/INPUTS.md). The [32-slot table](../../results/phase2_recovery/coefficients.csv) contains the raw coefficient, physical weighted harmonic, f00, resolved ratio, absolute integration error, resolution status and spectral/coverage flags. Use `export_coefficients` below for both staples. Its `audit_link` identifies the orientation on which the archived matrix audit was performed. Restricted-model signed ratios and selection labels are in the [derived 14-slot table](../../results/final_model/octupoles.csv). See the [benchmark interpretation](../../final_model/SCIENTIFIC_SUMMARY.md) and [spin-one comparison](deuteron.md).
 
 ## Reproduction from the repository root
 
@@ -92,6 +119,6 @@ The 780 direct evaluations (four CPU workers, 76 seconds in the integration envi
 
 Screening requires f₀₀>8e₀ and at least 1% of the sampled peak density. Resolved numerators exceed 8e with relative numerical error at most 0.5%. Tree panels enforce both spectral screens and the gluon fit-domain screen. The signed Sivers panels retain the fit and density screens and normalize to the verified matching tree f₀₀. Original overlapping masks apply at the central width. Adding k_T=0 and eight additional density probes increased the largest sampled peak by 26.5%, with the same floor decision at all 192 fixed-k points. [Density-floor checks](validation/floor.csv)
 
-The independently regenerated run passed all 817 overlapping coarse-amplitude comparisons and reproduced every dense eligibility flag (12,147 accepted and 11,253 rejected records across all exported labels). All six supplied quadrupole/helicity reference rows matched the lower-rank archive within CSV rounding. Over accepted octupoles, the largest difference in x_A w was 5.1×10⁻¹⁶ GeV⁻² and the largest difference in 1,000 w/f₀₀ was 1.6×10⁻¹³. The published figure exports identify Matplotlib 3.10.8; this reproduction uses the repository's locked Matplotlib version. Font rasterization and PDF metadata can change file hashes. The checksum manifest identifies the reference plots. [Numerical comparison](validation/dense.json)
+The independently regenerated run passed all 817 overlapping coarse-amplitude comparisons and reproduced every dense eligibility flag (12,147 accepted and 11,253 rejected records across all exported labels). All six supplied quadrupole/helicity reference rows matched the lower-rank archive within CSV rounding. Over accepted octupoles, the largest difference in x_A w was 5.1×10⁻¹⁶ GeV⁻² and the largest difference in 1,000 w/f₀₀ was 1.6×10⁻¹³. The published figure exports identify Matplotlib 3.10.8; the plotting requirements reproduce that rendering environment. Font rasterization and PDF metadata can change file hashes. The checksum manifest identifies the reference plots. [Numerical comparison](validation/dense.json)
 
 The numerical figures use the BCR quark source and the restricted WW gluon source credited in the model registry. The frozen single-replica gluon curves have no parameter-ensemble uncertainty band. The separate finite-order linearity ambiguity concerns the secondary scenarios. [BCR](https://arxiv.org/abs/0807.0323) · [T-even gluon model](https://doi.org/10.1140/epjc/s10052-020-8327-6) · [WW odd gluon source](https://doi.org/10.1140/epjc/s10052-024-12927-y)

@@ -1,6 +1,24 @@
 # Reproducing results
 
-Use Python 3.10 or newer. Install the listed dependencies in a separate environment. A fresh run needs no manuscript, bibliography, or network access after installation.
+## Nuclear model results
+
+From the repository root, install `models/lithium7/figure_reproduction/requirements.txt` in a separate plotting environment, then run
+
+```sh
+python models/lithium7/figure_reproduction/reproduce_figures.py
+```
+
+In the Python 3.11 model environment, install `models/lithium7/requirements.txt` and run
+
+```sh
+python models/lithium7/physical_checks/reproduce_physical_checks.py . --output-dir li7-run/physical_checks --check all
+```
+
+The figure command reads the three packaged tables. The physical check evaluates the four nuclear-motion settings and repeats the sampled helicity peak at two quadrature orders. [Publication figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1)
+
+## Spin algebra and hard responses
+
+The commands below reproduce the spin-algebra and hard-response checks. For the nuclear calculation, use the [lithium-7 model guide](https://github.com/zetanaut/Li7-TMDs/tree/main/models/lithium7). Install the dependencies in a dedicated Python environment.
 
 ```bash
 python -m venv .venv
@@ -9,7 +27,7 @@ pip install -r requirements.txt
 python scripts/run_validation.py --profile baseline
 ```
 
-`requirements-repro-py311.txt` records the exact package versions used for the supported Python 3.11.15 macOS arm64 checkpoint run. Install that file instead of `requirements.txt` when reproducing this environment; the recorded versions have been executed and passed `pip check` locally.
+`requirements-repro-py311.txt` records the exact package versions used for the Python 3.11 formal-validation environment. Install that file instead of `requirements.txt` when reproducing this environment; the recorded versions have been executed and passed `pip check` locally.
 
 The runner prints a unique `Run directory: ...` path. Use that exact path for subsequent commands:
 

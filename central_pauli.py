@@ -1,8 +1,8 @@
 """Independent central Pauli rescattering extension (not PVGlue24 full-vertex fit).
 
 Run within the existing Li7-TMDs checkout with src
-on PYTHONPATH. The emission vertices are the restricted fit (kappa1=1.28,
-kappa2=0). The rescattering vertex has an independent Pauli coupling cP.
+on PYTHONPATH. The emission vertices are the restricted fit (kappa1=1.28 GeV^2,
+kappa2=0). The rescattering vertex has an independent Pauli coupling cP in GeV^2.
 All returned responses are signed tree + single-exchange interference estimates.
 """
 import numpy as np
@@ -33,7 +33,8 @@ def fixed_mass(x,t,X,loop_order=24):
     """Return unweighted restricted even and weighted odd spin operators.
     Odd columns: F_y, Im H_x, Re H_y, Im H_z at momentum (sqrt(t),0).
     Spin coefficients refer to Cartesian Pauli matrices, not half-spin.
-    The last two returns are Dirac and unit-central-Pauli interference.
+    The last two returns are Dirac interference and the central Pauli contribution
+    for cP = 1 GeV^2.
     No spectator spectral weight is included here.
     """
     s=1-x;d=X-M*s;p=np.sqrt(t)

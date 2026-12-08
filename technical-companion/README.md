@@ -2,7 +2,7 @@
 
 Brandon B. Le and Dustin Keller, University of Virginia, December 3, 2026.
 
-The [technical companion (PDF)](technical_companion.pdf) gives the spin and tensor conventions, the quark SIDIS and Drell–Yan response catalogs, the gluon Born calculation, and checks of positivity and collinear limits. The [lithium-7 results](../docs/li7-model.md) give the numerical nuclear distributions.
+The [technical companion (PDF)](technical_companion.pdf) gives the spin and tensor conventions, the quark SIDIS and Drell–Yan response catalogs, the gluon Born calculation, and checks of positivity and collinear limits. The [numerical model specification](../octupole/physics.md) defines the nuclear convolution, rescattering interaction and spectral limits used for the [lithium-7 distributions](../docs/li7-model.md).
 
 ## Build the report
 

@@ -24,7 +24,8 @@ plt.rcParams.update({"font.family":"serif","font.serif":["STIXGeneral"],"mathtex
     "axes.labelsize":10,"axes.titlesize":12,"pdf.fonttype":42,
     "axes.formatter.use_mathtext":True,"savefig.facecolor":"white"})
 def symbol(l):
-    return "$"+rf"{l.channel}_{{{l.K}{l.m}}}^{{[{l.n}]}}"+"$"
+    suffix = rf"^{{[{l.n}]}}" if l.channel == "h" else ""
+    return "$" + rf"{l.channel}_{{{l.K}{l.m}}}" + suffix + "$"
 def flavor(fl):
     return {"g":"WW gluon","u":"Up valence","d":"Down valence"}[fl]
 def load():
@@ -73,9 +74,9 @@ def plot(ax,by,fl,l,fixed,axis):
     ax.set_ylabel(r"$x_A w_\nu$  (GeV$^{-2}$)")
 def legend(fig,runs):
     h=[Line2D([],[],color=c,ls=ls,lw=1.6,label=name) for _,c,ls,name in runs]
-    label=r"HO widths 0.09–0.13 GeV" + (r" at $c_P=+0.414$" if len(runs)>1 else "")
+    label=r"HO widths 0.09–0.13 GeV" + (r" at $c_P=+0.414$ GeV$^2$" if len(runs)>1 else "")
     h.append(Patch(color=BAND,label=label))
-    fig.legend(handles=h,loc="lower center",bbox_to_anchor=(.52,.017),ncol=len(h),frameon=False,
+    fig.legend(handles=h,title=r"$c_P$ in GeV$^2$" if len(runs)>1 else None,loc="lower center",bbox_to_anchor=(.52,.017),ncol=len(h),frameon=False,
                handlelength=1.8,columnspacing=1.0,fontsize=9)
 def header(fig,title,sub):
     fig.text(.077,.954,title,ha="left",va="top",fontsize=18)
@@ -106,8 +107,8 @@ def candidates(by):
             fig,axes=plt.subplots(rows,cols,figsize=(12.6,7.2 if rows==2 else 4.9),squeeze=False)
             fig.subplots_adjust(left=.083,right=.978,bottom=.16 if rows==2 else .23,top=.75 if rows==2 else .67,
                                 wspace=.55,hspace=.87)
-            title={"linearity":"Gluon linear polarization","gluon_number":"Gluon number","quark_number":"Valence-quark number"}[group]
-            header(fig,title+" octupoles",r"$\bar x=0.30$    •    "+
+            title={"linearity":"Gluon linear polarization octupoles","gluon_number":"Octupole TMDs for unpolarized gluons","quark_number":"Octupole TMDs for unpolarized valence quarks"}[group]
+            header(fig,title,r"$\bar x=0.30$    •    "+
                    (r"BCR08, $Q^2=0.30$ GeV$^2$, $[+]$" if quark else r"Restricted emission, $Q=1.64$ GeV, $[+,+]$")+
                    r"    •    Single-exchange estimates    •    $w_\nu=c_n(k_T/M_A)^n C_\nu$")
             for ax,(fl,l) in zip(axes.flat,entries):

@@ -1,0 +1,32 @@
+{
+  "source_repository": "https://github.com/zetanaut/Li7-TMDs",
+  "model_release": "octupole-v1",
+  "source_revision": "a72cc0b0bcd719d88588a58651252bf5ca98c4d9",
+  "reference_runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "reference_model": {
+    "oscillator_width_GeV": 0.11,
+    "gluon_Q_GeV": 1.64,
+    "quark_nominal_Q2_GeV2": 0.3,
+    "quark_alpha_s": 0.3,
+    "gluon_cP_GeV2": 0.414,
+    "link_direction": "future"
+  },
+  "reference_files": {
+    "expected/native_motion_ablation.csv": {
+      "sha256": "4479c773a29a0a92145d7db6db4e080ca2621952bceb9da81512505f9bb0a66f",
+      "bytes": 46005
+    },
+    "expected/physical_sensitivity_peak_recheck.csv": {
+      "sha256": "d92f6d5c56c839d03294d0162def1ef204f3086f67cb45462b3f202be9028dbb",
+      "bytes": 720
+    },
+    "expected/physical_sensitivity_peak_recheck.json": {
+      "sha256": "57dc5caaa87281b7250dc121b52acefa550adde95ed410efaf8c2bebb3e29f38",
+      "bytes": 1500
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Lithium-7 publication figure inputs",
+  "public_repository": "https://github.com/zetanaut/Li7-TMDs",
+  "model_release": "octupole-v1",
+  "scripts": [
+    {
+      "file": "reproduce_figures.py",
+      "sha256": "36631705a0d06abe9bf84b4a7048ef43310a53510225e9b3dc441bf84b61fb96"
+    },
+    {
+      "file": "plot_retained.py",
+      "sha256": "62fa101cfbca5812b7032dec53ec57fe237ecb63a63570d76ae441719786e327"
+    },
+    {
+      "file": "plot_octupoles.py",
+      "sha256": "e9f508d3343605e388561b81409d01a90acd1f335c55be15034db47e722a072c"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "data/dense_curves.csv.gz",
+      "rows": 23400,
+      "columns": 14,
+      "sha256": "fe2502ad9ec2bd87187263c9f364efe5526a99c14c8cfe42a84032d74cee0cb3",
+      "uncompressed_sha256": "07ee4407b93220c66dacff498d2ca6a7088670d0649eac98c777a61c587eaa85",
+      "public_source": "https://github.com/zetanaut/Li7-TMDs/blob/octupole-v1/models/lithium7/plot_data/dense_curves.csv",
+      "selection": "Complete table, gzip-compressed without changing CSV content."
+    },
+    {
+      "file": "data/octupoles.csv.gz",
+      "rows": 16464,
+      "columns": 40,
+      "sha256": "eef82ae9d5cf3957dde9951b0ba885be1f5e4fdea6a836e912491783a8b2a3f5",
+      "uncompressed_sha256": "6f11cd9110a0485d4201a6e1e9e2cfb3e74a2853888edf698903f09770f3461c",
+      "public_source": "https://github.com/zetanaut/Li7-TMDs/blob/octupole-v1/results/final_model/octupoles.csv",
+      "selection": "Complete table, gzip-compressed without changing CSV content."
+    },
+    {
+      "file": "data/octupole_x030.csv.gz",
+      "rows": 35280,
+      "columns": 24,
+      "sha256": "d0470b4cf8cf4f947b45133bc59d2b5db4a8a37d0a473001f3a039153036ffeb",
+      "uncompressed_sha256": "f05331b3aafc031faf86f7fe61e985f974c2df64dfe28b6bf89b9b327a94317b",
+      "public_source": "https://github.com/zetanaut/Li7-TMDs/releases/download/octupole-v1/coefficients.csv.gz",
+      "selection": "Rows with K=3 and xbar=0.30; every original column and value retained."
+    }
+  ],
+  "outputs": [
+    {
+      "file": "../figures/li7_gluon_helicity.pdf",
+      "script": "plot_retained.py",
+      "description": "Four gluon helicity octupoles with fixed-fraction and fixed-momentum slices",
+      "width_inches": 6.8
+    },
+    {
+      "file": "../figures/li7_quark_helicity.pdf",
+      "script": "plot_retained.py",
+      "description": "Four quark helicity octupoles for both valence flavors",
+      "width_inches": 6.8
+    },
+    {
+      "file": "../figures/li7_quark_octupoles.pdf",
+      "script": "plot_retained.py",
+      "description": "Seven quark helicity-flip octupoles with the axial-spectator down-valence selection zero",
+      "width_inches": 6.8
+    },
+    {
+      "file": "../figures/li7_gluon_linear_octupoles_prd.pdf",
+      "script": "plot_octupoles.py",
+      "description": "Seven gluon linear-polarization octupoles with separate coupling and nuclear-width variations",
+      "width_inches": 6.8
+    },
+    {
+      "file": "../figures/li7_number_octupoles.pdf",
+      "script": "plot_octupoles.py",
+      "description": "Nine panels for unpolarized partons, with gluon, up-valence and down-valence rows",
+      "width_inches": 6.8
+    }
+  ],
+  "repository_paths": {
+    "scripts_and_inputs": "models/lithium7/figure_reproduction",
+    "figure_outputs": "models/lithium7/figures",
+    "run_from": "repository root",
+    "command": "python models/lithium7/figure_reproduction/reproduce_figures.py"
+  }
+}

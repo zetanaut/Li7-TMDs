@@ -259,7 +259,7 @@ class EvidenceTests(unittest.TestCase):
 
     def test_public_scope_filters_handoff_artifacts(self):
         for path in ('reference/spin32_tmd.tex', 'assets/manuscript/figure.png',
-                     'docs/handoff.zip', 'site-copy.tar.gz', 'notes/CODEX_prompt.txt'):
+                     'docs/handoff.zip', 'site-copy.tar.gz', 'notes/private_prompt.txt'):
             self.assertTrue(forbidden(path), path)
         self.assertTrue(forbidden('sitemap.xml.gz'))
         self.assertFalse(forbidden('sitemap.xml.gz', site=True))

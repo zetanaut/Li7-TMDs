@@ -1,6 +1,6 @@
 # Lithium-7 model benchmarks
 
-Read the scientific summary for the native tree estimates and the complete benchmark. The tree atlas covers all 42 cells and every octupole slot. The helicity and signed atlases show the x̄=0.30 slice. The derived table covers all six x̄ values and seven transverse momenta for each available model. The model guide identifies the source revisions and the public scientific inputs.
+This grid compares native tree inputs and the Dirac-only gluon rescattering control. The [current model](../octupole/physics.md) also includes the independent gluon Pauli interaction. The tree atlas covers all 42 cells and every octupole slot. The helicity and signed atlases show the x̄=0.30 slice. The derived table covers all six x̄ values and seven transverse momenta for each available model. The model guide identifies the source revisions and the public scientific inputs.
 
 ## Model registry
 
@@ -20,7 +20,7 @@ The signed calculations include the native even inputs at the same scale. The BC
 
 ## Files and conventions
 
-All data and figures below live in `results/final_model/`. The source revision is `6b1882fa8679aa07fa7761ac996b4d481fc89e01`. Its existing convolution, source functions and masks supply the inputs. The finalization adds a subdirectory of scripts and a subdirectory of results.
+All data and figures below live in `results/final_model/`. The tables use the native constituent inputs, one-body convolution and numerical masks recorded in the [model provenance](../models/lithium7/model_provenance.json).
 
 - **benchmark_octupoles.csv** supplies 14 slots × 3 primary species at x̄=0.30 and k=0.45 GeV. **benchmark_check.json** records a comparison to all 168 rows of the supplied benchmark and all 20 model/flavor groups of the supplied coverage table. Coverage's passing rows count the original combined cell mask. Numerical numerator resolution is a separate condition.
 - **octupoles.csv** contains the full plot data and derived diagnostic. Every original field, including `raw_C`, `weighted`, `error`, `status`, `denominator_valid` and `display_ratio`, is copied verbatim. Each source row retains its `link`. For BCR past-staple rows read `plot_link`, `link_amplitude` and `signed_ratio_to_tree`. These apply exact staple parity to both the numerator and its matched link-even tree denominator. The archived future value stays in `weighted`. A direct past-staple nuclear evaluation at the benchmark verifies every BCR octupole. Restricted gluon staples were independently integrated in the parent.

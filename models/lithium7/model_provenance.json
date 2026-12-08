@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/zetanaut/Li7-TMDs",
+  "nuclear_model_revision": "83105b0fd22c6869b454210ebb35349f4d56b166",
+  "restricted_source_revision": "6b1882fa8679aa07fa7761ac996b4d481fc89e01",
+  "spin_conventions_revision": "19fa1a9719ca71fe5325243cf695d2ded2d890b4",
+  "octupole_numerical_release": "octupole-v1",
+  "octupole_numerical_revision": "9c61afdd5df6900b94b5fe7ff6f021a7bbe031ff"
+}

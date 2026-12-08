@@ -1,6 +1,6 @@
 # Restricted gluon model and lithium-7 octupoles
 
-The [scientific summary](SCIENTIFIC_SUMMARY.md) explains the [numerical benchmark](../results/phase2_recovery/representative.csv). The [source comparison](SOURCE_ISSUE.md) gives the two linearity expressions and their residuals.
+This Dirac-only calculation supplies the restricted WW control for the [independent Pauli model](../octupole/physics.md). The [scientific summary](SCIENTIFIC_SUMMARY.md) explains the [numerical benchmark](../results/phase2_recovery/representative.csv). The [source comparison](SOURCE_ISSUE.md) gives the two linearity expressions and their residuals.
 
 ## Reproduction
 

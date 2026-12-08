@@ -1,4 +1,6 @@
-# Lithium-7 octupole TMDs in the canonical impulse model
+# Lithium-7 octupoles with tree and restricted Dirac inputs
+
+These benchmarks describe the tree inputs and the Dirac-only gluon rescattering control. The [current calculation](../octupole/physics.md) includes the independent Pauli interaction, which generates the two upper gluon branches. The valence-quark inputs retain the BCR single-exchange prescription.
 
 ## 1. Native tree estimates
 
@@ -21,9 +23,9 @@ The table gives **1,000 × weighted harmonic / f₀₀** per unit target octupol
 | f.33[3] | input zero | input zero | f.33[3] | input zero |
 | g.33[3] | −0.8647 | −0.2737 | g.33[3] | −0.2271 |
 | h.33[2] | −0.5931 | +0.0865 | h.33[1] | input zero |
-| h.33[4] | +0.3133 | unresolved | h.33[5] | selection zero |
+| h.33[4] | +0.3133 | axial-spectator zero | h.33[5] | selection zero |
 
-BCR has eleven allowed even-link slots and three absent odd inputs. For dᵥ, h.33[4] is below numerical resolution (absolute error 8.32 × 10⁻¹³ GeV⁻²). The restricted gluon tree has four even-link helicity slots and ten odd slots with zero tree response. Two of the latter also vanish with the restricted one-loop inputs. Its linearity couples as qP₊. The conjugate m=2,3 upper branches need orbital order 1+m, while the canonical p-shell spin density is quadratic in momentum. The restricted vertex omits q³P₋ and the longitudinal odd linearity. Term ablation and angular reconstruction support the zeros in h.32[4] and h.33[5]. An odd-staple rank-zero harmonic h.32[0] remains possible. Its unregulated transverse integral cannot establish a straight-link collinear gluon transversity PDF.
+BCR has eleven allowed even-link slots and three absent odd inputs. For dᵥ, the original projection of h.33[4] lay below its absolute error of 8.32 × 10⁻¹³ GeV⁻². Isolating the BCR terms establishes a selection zero because the chosen axial spectator has zero pretzelosity. The restricted gluon tree has four even-link helicity slots and ten odd slots with zero tree response. Two of the latter also vanish with the restricted one-loop inputs. Its linearity couples as qP₊. The conjugate m=2,3 upper branches need orbital order 1+m, while the canonical p-shell spin density is quadratic in momentum. The restricted vertex omits q³P₋ and the longitudinal odd linearity. Term ablation and angular reconstruction support the zeros in h.32[4] and h.33[5]. An odd-staple rank-zero harmonic h.32[0] remains possible. Its unregulated transverse integral cannot establish a straight-link collinear gluon transversity PDF.
 
 ## 2. Helicity inputs and nuclear origin
 

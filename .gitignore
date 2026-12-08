@@ -5,3 +5,5 @@ __pycache__/
 .DS_Store
 site/
 validation_runs/
+/li7-run/
+/models/lithium7/figure_reproduction/results/

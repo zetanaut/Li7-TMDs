@@ -4,13 +4,15 @@ A polarized lithium-7 nucleus has spin 3/2. Its rank-three polarization gives ac
 
 **[Lithium-7 TMD results](li7-model.md)** · [Data and reproduction commands](https://github.com/zetanaut/Li7-TMDs/tree/main/models/lithium7) · [Technical companion (PDF)](https://github.com/zetanaut/Li7-TMDs/blob/main/technical-companion/technical_companion.pdf)
 
-The canonical impulse model predicts opposite signs for the valence-quark and gluon longitudinal helicity octupoles at x̄ = 0.30 and kₜ = 0.45 GeV. The ratio g₃₀/f₀₀ is −0.0001845 for valence u, −0.0006083 for valence d, and +0.0007255 for gluons at their respective model scales.
+The shell-model impulse calculation gives opposite signs for the valence-quark and gluon longitudinal helicity octupoles at x̄ = 0.30 and kₜ = 0.45 GeV. The ratio g₃₀/f₀₀ is −0.0001845 for valence u, −0.0006083 for valence d, and +0.0007255 for gluons at their respective model scales.
 
 The independent coefficient count is **32 quark and 32 gluon coefficients** per specified flavor and gauge-link/color class. In either sector the ranks K = 0, 1, 2, 3 contribute 2, 6, 10, and 14 coefficients. The new spin-3/2 sector is the rank-3 octupole.
 
+The [five publication figures](li7-model.md#publication-figures) cover gluon and quark helicity, quark helicity flip, gluon linear polarization, and TMDs for unpolarized partons. [Reproduce the figures and nuclear-motion comparison](reproducing-results.md#nuclear-model-results)
+
 ## Single-exchange octupole model
 
-The central Pauli rescattering extension supplies the two upper gluon linear-polarization branches and the signed valence-quark number octupoles. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](https://github.com/zetanaut/Li7-TMDs/tree/main/octupole) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1)
+The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](https://github.com/zetanaut/Li7-TMDs/tree/main/octupole) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.1)
 
 ## Recommended reading/running order
 
