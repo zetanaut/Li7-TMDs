@@ -49,7 +49,7 @@ PUBLIC_BINARY_PATHS = {
         'li7_gluon_helicity', 'li7_quark_helicity',
         'li7_quark_octupoles', 'li7_gluon_sivers_signed',
         'born_analyzers', 'octupole_rotation',
-        'li7_gluon_linear_octupoles_prd', 'li7_number_octupoles')),
+        'li7_gluon_linear_octupoles_prd', 'li7_number_octupoles', 'li7_g31_high_x')),
     *('models/lithium7/figure_reproduction/data/' + name for name in (
         'dense_curves.csv.gz', 'octupoles.csv.gz', 'octupole_x030.csv.gz')),
 }

@@ -5,7 +5,7 @@
   "scripts": [
     {
       "file": "reproduce_figures.py",
-      "sha256": "36631705a0d06abe9bf84b4a7048ef43310a53510225e9b3dc441bf84b61fb96"
+      "sha256": "958105a4046bea97d821991061a9c8752c121c2e779bfbb67a58b9daff433827"
     },
     {
       "file": "plot_retained.py",
@@ -13,7 +13,11 @@
     },
     {
       "file": "plot_octupoles.py",
-      "sha256": "388f0cacabff4efe3fdfc5e067d22aa9ab7ddc1d1f76b65129254b526673d48f"
+      "sha256": "7778c3cf733b7d63a7a1dd058dc82ff2375fa42df5fa118a226cc83aec7954a4"
+    },
+    {
+      "file": "../focused_g31/focused_g31.py",
+      "sha256": "7c40683d91fe2147fd6b1d58fd902e66441485d86bc3c0e3f7c449361503ecad"
     }
   ],
   "inputs": [
@@ -43,6 +47,15 @@
       "uncompressed_sha256": "f05331b3aafc031faf86f7fe61e985f974c2df64dfe28b6bf89b9b327a94317b",
       "public_source": "https://github.com/zetanaut/Li7-TMDs/releases/download/octupole-v1/coefficients.csv.gz",
       "selection": "Rows with K=3 and xbar=0.30; every original column and value retained."
+    },
+    {
+      "file": "../focused_g31/reference_data/focused_g31.csv",
+      "rows": 780,
+      "columns": 49,
+      "sha256": "f4f3bc74d07087a117802842103a9ae157b8d2ee18abce17466c3b7a8f964006",
+      "public_source": "https://github.com/zetanaut/Li7-TMDs/blob/octupole-v1.0.3/models/lithium7/focused_g31/reference_data/focused_g31.csv",
+      "selection": "Complete directly evaluated up-valence g31 table at xbar 0.30 and 0.60.",
+      "calculation_provenance": "../focused_g31/reference_data/provenance.json"
     }
   ],
   "outputs": [
@@ -62,6 +75,12 @@
       "file": "../figures/li7_quark_octupoles.pdf",
       "script": "plot_retained.py",
       "description": "Seven quark helicity-flip octupoles with the axial-spectator down-valence selection zero",
+      "width_inches": 6.8
+    },
+    {
+      "file": "../figures/li7_g31_high_x.pdf",
+      "script": "../focused_g31/focused_g31.py",
+      "description": "Up-valence g31 weighted density and tree-normalized percentage at xbar 0.30 and 0.60",
       "width_inches": 6.8
     },
     {

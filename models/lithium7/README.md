@@ -1,12 +1,12 @@
 # Lithium-7 model and reproduction
 
-The lithium-7 calculation convolves a harmonic-oscillator shell-model density with native spectator-model TMDs for valence quarks and gluons. A proton in the p shell carries the nuclear polarization. The valence sector uses the Bacchetta–Conti–Radici model. The gluon sector uses restricted spectator emission and an independent Pauli coupling at the rescattering vertex. [Plots and benchmarks](../../docs/li7-model.md) · [Spin conventions](../../technical-companion/README.md) · [Model derivation](../../octupole/physics.md)
+The lithium-7 calculation convolves a harmonic-oscillator shell-model density with native spectator-model TMDs for valence quarks and gluons. A proton in the p shell carries the nuclear polarization. The valence sector uses the Bacchetta–Conti–Radici (BCR) model. The gluon sector uses restricted Weizsäcker–Williams (WW) spectator emission and an independent Pauli coupling at the rescattering vertex. [Plots and benchmarks](../../docs/li7-model.md) · [Spin conventions](../../technical-companion/README.md) · [Model derivation](../../octupole/physics.md)
 
 ## Single-exchange octupole model
 
-The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](../../octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
+The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](../../octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.3)
 
-The current gluon calculation uses the direct cut trace and the restricted Table VII convention at zero Pauli coupling. The native BCR proton up- and down-valence integrals of 1.84313 and 0.77440 give lithium counts of 8.62699 and 9.69572. Absolute densities and the matching flavor denominators retain these nuclear weights. [Source comparisons and normalization](../../octupole/physics.md)
+The current gluon calculation uses the direct cut trace and the restricted journal Table 7 convention at zero Pauli coupling. The native BCR proton up- and down-valence integrals of 1.84313 and 0.77440 give lithium counts of 8.62699 and 9.69572. Absolute densities and the matching flavor denominators retain these nuclear weights. [Source comparisons and normalization](../../octupole/physics.md)
 
 ## TMD figures and dense tables
 
@@ -15,6 +15,7 @@ The current gluon calculation uses the direct cut trace and the restricted Table
 | [Gluon helicity](figures/li7_gluon_helicity.pdf) | Four restricted-tree helicity amplitudes, x_A w versus k_T² and x̄ |
 | [Quark helicity](figures/li7_quark_helicity.pdf) | Four valence helicity amplitudes, x_A w at x̄=0.30 |
 | [Quark helicity flip](figures/li7_quark_octupoles.pdf) | Seven valence helicity-flip amplitudes, including the axial-spectator selection zero for the d fourth-order branch |
+| [Focused up-valence helicity](figures/li7_g31_high_x.pdf) | x_A w31 and 100 w31/f00 versus k_T², comparing x̄ = 0.30 and 0.60 |
 | [Gluon linear polarization](figures/li7_gluon_linear_octupoles_prd.pdf) | Seven linear-polarization octupoles at five rescattering couplings. |
 | [Unpolarized gluons and valence quarks](figures/li7_number_octupoles.pdf) | The f31, f32 and f33 responses for gluons, up valence and down valence. |
 
@@ -42,11 +43,11 @@ In the Python 3.11 model environment, install `models/lithium7/requirements.txt`
 python models/lithium7/physical_checks/reproduce_physical_checks.py . --output-dir li7-run/physical_checks --check all
 ```
 
-The figure command reads the three packaged tables. The physical check evaluates the four nuclear-motion settings and repeats the sampled helicity peak at two quadrature orders. [Publication figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
+The figure command reads the three general plotting tables and the 780-cell focused up-valence table. It redraws all six figures without running the convolution. The physical check evaluates the four nuclear-motion settings and repeats the sampled helicity peak at two quadrature orders. [Publication figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.3)
 
 ## Native nuclear motion
 
-At x̄ = 0.30, k_T = 0.45 GeV and width 0.11 GeV, longitudinal recoil alone gives gluon w(g31) = 0.0120858117913 GeV⁻². Shifting the transverse argument alone gives 0.000832294057124 GeV⁻². Applying both gives 0.000983386085900 GeV⁻². Freezing both leaves a residual of −9.94 × 10⁻¹⁶ GeV⁻². All four calculations use the same nuclear spin-orbital density. Recoil changes the sampled longitudinal fraction, while transverse motion shifts the parton momentum by −x_N p_T. The responses are per unit target component and do not add linearly. Their tree denominators also vary. The separate peak check gives an up-valence g31/f00 of −0.03392514 at the original sampled point (0.60, 0.25 GeV). The newer dense fraction slices extend to 0.45. [Switch definitions and comparison tolerances](https://github.com/zetanaut/Li7-TMDs/tree/main/models/lithium7/physical_checks) · [384 native-motion coefficients](https://github.com/zetanaut/Li7-TMDs/blob/main/models/lithium7/physical_checks/expected/native_motion_ablation.csv)
+At x̄ = 0.30, k_T = 0.45 GeV and width 0.11 GeV, longitudinal recoil alone gives gluon w(g31) = 0.0120858117913 GeV⁻². Shifting the transverse argument alone gives 0.000832294057124 GeV⁻². Applying both gives 0.000983386085900 GeV⁻². Freezing both leaves a residual of −9.94 × 10⁻¹⁶ GeV⁻². All four calculations use the same nuclear spin-orbital density. Recoil changes the sampled longitudinal fraction, while transverse motion shifts the parton momentum by −x_N p_T. The responses are per unit target component and do not add linearly. Their tree denominators also vary. The separate peak check gives the weighted ratio $w_{31}/f_{00}=(k_T/M_A)g_{31}/f_{00}=-0.03392514$ at the original sampled point (0.60, 0.25 GeV). The general fraction slices extend through x̄ = 0.45. The focused x̄ = 0.60 slice reaches approximately −3.41% near 0.23 GeV. [Switch definitions and comparison tolerances](https://github.com/zetanaut/Li7-TMDs/tree/main/models/lithium7/physical_checks) · [384 native-motion coefficients](https://github.com/zetanaut/Li7-TMDs/blob/main/models/lithium7/physical_checks/expected/native_motion_ablation.csv)
 
 ## Restricted-model inputs and coarse data
 
@@ -54,9 +55,13 @@ At x̄ = 0.30, k_T = 0.45 GeV and width 0.11 GeV, longitudinal recoil alone give
 |---|---|---|
 | Primary valence u, d | A-BCR08_tree-v1 | Q=√0.30 GeV, future/past quark |
 | Primary gluon | R1-tree-v1 | Q=1.64 GeV, WW [+,+]/[−,−], restricted replica 11 |
-| Helicity comparison | A-minimal_JAM22-v1 and BDSSV24/NNPDF4.0 | Q=2.49622 GeV, β=0.25 GeV²; valence differences in numerator and denominator |
+| Helicity comparison | A-minimal_JAM22-v1 and BDSSV24/NNPDF4.0 | Q ≈ 2.50 GeV, β=0.25 GeV², full flavors and separate valence differences |
 | Main signed diagnostic | R1-Sivers-v1 | WW, matching restricted tree denominator |
 | Secondary | A-PVGlue20-v1 (even), A-BCR08-v1, R1-Table7-v1, R1-Eq42-v1 | Native scales; the two linearity expressions are a source sensitivity |
+
+The Gaussian mechanism comparison uses the full u and d distributions, whereas the spectator-model curves use valence u and d. In the Gaussian benchmark table, rows labeled u and d give the full flavors. The additional u_v and d_v rows subtract the antiquark in both the helicity numerator and the unpolarized denominator. JAM supplies one PDF input. The independent comparison pairs BDSSV24 polarized PDFs with NNPDF4.0 unpolarized PDFs. The Gaussian transverse width is 0.25 GeV² at Q ≈ 2.50 GeV (tabulated grid scale 2.49622 GeV). [Benchmark rows](../../results/final_model/helicity_benchmark.csv)
+
+On the original coarse grid, the largest helicity ratios by absolute value were −3.39% for up-valence $w_{31}/f_{00}$ at (0.60, 0.25 GeV), +0.658% for down-valence $g_{30}/f_{00}$ at (0.60, 0.02 GeV), and −0.762% for gluon $g_{30}/f_{00}$ at (0.45, 0.02 GeV). Coordinates are (x̄, k_T). The last two points lie at the lower k_T boundary of that coarse grid. At (0.30, 0.45 GeV), the gluon ratio is positive, +0.0725531%.
 
 The native quark and gluon models are calculated at different scales. The source and normalization registry is in [phase2/INPUTS.md](../../phase2/INPUTS.md). The [32-slot table](../../results/phase2_recovery/coefficients.csv) contains the raw coefficient, physical weighted harmonic, f00, resolved ratio, absolute integration error, resolution status and spectral/coverage flags. Use `export_coefficients` below for both staples. Its `audit_link` identifies the orientation on which the archived matrix audit was performed. Restricted-model signed ratios and selection labels are in the [derived 14-slot table](../../results/final_model/octupoles.csv). See the [benchmark interpretation](../../final_model/SCIENTIFIC_SUMMARY.md) and [spin-one comparison](deuteron.md).
 

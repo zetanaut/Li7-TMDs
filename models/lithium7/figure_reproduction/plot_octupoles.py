@@ -209,7 +209,7 @@ def gluon_linearity(table):
                  borderaxespad=0., labelspacing=.5)
     legax.add_patch(plt.Rectangle((.04, .10), .10, .11, transform=legax.transAxes,
                                  color=BAND, ec="none"))
-    legax.text(.19, .155, "HO width envelope\n" + r"at $c_P=+0.414$ GeV$^2$",
+    legax.text(.19, .155, "Nuclear-width envelope\n" + r"at $c_P=+0.414$ GeV$^2$",
                transform=legax.transAxes, va="center", fontsize=8.5)
     return fig
 
@@ -217,7 +217,7 @@ def gluon_linearity(table):
 def gluon_number(table):
     fig, axes = plt.subplots(1, 3, figsize=(6.8, 3.05))
     fig.subplots_adjust(left=.115, right=.98, top=.76, bottom=.30, wspace=.47)
-    header(fig, "Gluon number octupoles",
+    header(fig, "Octupole TMDs for unpolarized gluons",
            r"$\bar{x}=0.30$, $Q=1.64$ GeV, $[+,+]$; single-exchange estimates")
     fig.supylabel(r"$x_A w_\nu$ [GeV$^{-2}$]", x=.012, y=.54, fontsize=9)
     for i, label in enumerate(GLUON_F):
@@ -229,7 +229,7 @@ def gluon_number(table):
                bbox_to_anchor=(.53, .057), ncol=5, frameon=False,
                columnspacing=1.25, handlelength=2.3, labelspacing=.15)
     fig.legend(handles=[Patch(facecolor=BAND, edgecolor="none",
-                              label=r"HO width envelope at $c_P=+0.414$ GeV$^2$")],
+                              label=r"Nuclear-width envelope at $c_P=+0.414$ GeV$^2$")],
                loc="lower center", bbox_to_anchor=(.53, -.003), frameon=False,
                handlelength=1.5)
     return fig
@@ -239,7 +239,7 @@ def quark_number(table):
     fig, axes = plt.subplots(2, 3, figsize=(6.8, 4.45))
     fig.subplots_adjust(left=.115, right=.98, top=.825, bottom=.16,
                         hspace=.52, wspace=.47)
-    header(fig, "Valence-quark number octupoles",
+    header(fig, "Octupole TMDs for unpolarized valence quarks",
            r"$\bar{x}=0.30$, $Q^2=0.30$ GeV$^2$, $[+]$; BCR08 single exchange")
     fig.supylabel(r"$x_A w_\nu$ [GeV$^{-2}$]", x=.012, y=.51, fontsize=9)
     for row, flavor in enumerate(("u", "d")):
@@ -252,7 +252,7 @@ def quark_number(table):
                 axes[row, col].tick_params(labelbottom=False)
     handles = [Line2D([], [], color="#111111", lw=1.2,
                       label=r"BCR08, $\alpha_s=0.30$"),
-               Patch(facecolor=BAND, edgecolor="none", label="HO width envelope")]
+               Patch(facecolor=BAND, edgecolor="none", label="Nuclear-width envelope")]
     fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(.53, .015),
                ncol=2, frameon=False, columnspacing=2.0, handlelength=2.5)
     return fig
@@ -262,7 +262,7 @@ def combined_number(table):
     fig, axes = plt.subplots(3, 3, figsize=(6.8, 6.25))
     fig.subplots_adjust(left=.115, right=.98, top=.87, bottom=.205,
                         hspace=.57, wspace=.47)
-    header(fig, "Octupole TMDs for unpolarized partons in lithium-7",
+    header(fig, "Octupole TMDs for unpolarized partons",
            r"$\bar{x}=0.30$; gluons: $Q=1.64$ GeV; quarks: $Q^2=0.30$ GeV$^2$")
     fig.supylabel(r"$x_A w_\nu$ [GeV$^{-2}$]", x=.012, y=.54, fontsize=9)
     for row, flavor in enumerate(("g", "u", "d")):
@@ -281,7 +281,7 @@ def combined_number(table):
                frameon=False, handlelength=2.3, columnspacing=1.15, labelspacing=.2)
     fig.legend(handles=[Line2D([], [], color="#111111", lw=1.2,
                                label=r"Quark curves: BCR08, $\alpha_s=0.30$"),
-                        Patch(facecolor=BAND, edgecolor="none", label="HO width envelope")],
+                        Patch(facecolor=BAND, edgecolor="none", label="Nuclear-width envelope")],
                loc="lower center", bbox_to_anchor=(.53, .021), ncol=2,
                frameon=False, handlelength=2.3, columnspacing=1.7)
     return fig

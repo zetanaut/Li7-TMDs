@@ -1,0 +1,130 @@
+{
+  "figure": "li7_g31_high_x.pdf",
+  "width_inches": 6.8,
+  "height_inches": 3.65,
+  "input_rows": 780,
+  "selected_rows": 780,
+  "exported_central_point_records": 260,
+  "xbar": [
+    0.3,
+    0.6
+  ],
+  "central_width_GeV": 0.11,
+  "band_widths_GeV": [
+    0.09,
+    0.11,
+    0.13
+  ],
+  "native_Q0_squared_GeV2": 0.3,
+  "xaxis": "k_T^2 [GeV^2]",
+  "xaxis_limits_GeV2": [
+    0.0,
+    1.0
+  ],
+  "curves": [
+    {
+      "xbar": 0.3,
+      "quantity": "density",
+      "display_factor": 1.0,
+      "input_points": 130,
+      "accepted_points": 130,
+      "masked_points": 0,
+      "accepted_structural_zero_points": 1,
+      "line_matches_display_columns_exactly": true,
+      "nonzero_raw_max_absolute_difference": 0.0,
+      "accepted_zero_max_raw_absolute_residual": 2.094506469768259e-18
+    },
+    {
+      "xbar": 0.3,
+      "quantity": "ratio",
+      "display_factor": 100.0,
+      "input_points": 130,
+      "accepted_points": 130,
+      "masked_points": 0,
+      "accepted_structural_zero_points": 1,
+      "line_matches_display_columns_exactly": true,
+      "nonzero_raw_max_absolute_difference": 0.0,
+      "accepted_zero_max_raw_absolute_residual": 2.0902149987222876e-19
+    },
+    {
+      "xbar": 0.6,
+      "quantity": "density",
+      "display_factor": 1.0,
+      "input_points": 130,
+      "accepted_points": 130,
+      "masked_points": 0,
+      "accepted_structural_zero_points": 1,
+      "line_matches_display_columns_exactly": true,
+      "nonzero_raw_max_absolute_difference": 0.0,
+      "accepted_zero_max_raw_absolute_residual": 1.6019043385664125e-17
+    },
+    {
+      "xbar": 0.6,
+      "quantity": "ratio",
+      "display_factor": 100.0,
+      "input_points": 130,
+      "accepted_points": 130,
+      "masked_points": 0,
+      "accepted_structural_zero_points": 1,
+      "line_matches_display_columns_exactly": true,
+      "nonzero_raw_max_absolute_difference": 0.0,
+      "accepted_zero_max_raw_absolute_residual": 1.0896217253224152e-17
+    }
+  ],
+  "bands": [
+    {
+      "xbar": 0.3,
+      "quantity": "density",
+      "widths_GeV": [
+        0.09,
+        0.11,
+        0.13
+      ],
+      "points_accepted_at_all_three_widths": 130,
+      "masked_points": 0,
+      "method": "minimum and maximum of three accepted direct evaluations"
+    },
+    {
+      "xbar": 0.3,
+      "quantity": "ratio",
+      "widths_GeV": [
+        0.09,
+        0.11,
+        0.13
+      ],
+      "points_accepted_at_all_three_widths": 130,
+      "masked_points": 0,
+      "method": "minimum and maximum of three accepted direct evaluations"
+    },
+    {
+      "xbar": 0.6,
+      "quantity": "density",
+      "widths_GeV": [
+        0.09,
+        0.11,
+        0.13
+      ],
+      "points_accepted_at_all_three_widths": 130,
+      "masked_points": 0,
+      "method": "minimum and maximum of three accepted direct evaluations"
+    },
+    {
+      "xbar": 0.6,
+      "quantity": "ratio",
+      "widths_GeV": [
+        0.09,
+        0.11,
+        0.13
+      ],
+      "points_accepted_at_all_three_widths": 130,
+      "masked_points": 0,
+      "method": "minimum and maximum of three accepted direct evaluations"
+    }
+  ],
+  "all_line_arrays_match_display_columns_exactly": true,
+  "interpolation_or_smoothing_applied": false,
+  "band_statistical_coverage": null,
+  "structural_zero_policy": "Only explicitly accepted_zero records may display a structural zero.",
+  "mask_policy": "Excluded display values remain NaN; a band needs all three widths accepted.",
+  "ratio_interpretation": "Weighted TMD ratio per unit target octupole, not an asymmetry."
+}

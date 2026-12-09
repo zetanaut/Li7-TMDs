@@ -8,11 +8,11 @@ The shell-model impulse calculation gives opposite signs for the valence-quark a
 
 The independent coefficient count is **32 quark and 32 gluon coefficients** per specified flavor and gauge-link/color class. In either sector the ranks K = 0, 1, 2, 3 contribute 2, 6, 10, and 14 coefficients. The new spin-3/2 sector is the rank-3 octupole.
 
-The [five publication figures](li7-model.md#publication-figures) cover gluon and quark helicity, quark helicity flip, gluon linear polarization, and TMDs for unpolarized partons. [Reproduce the figures and nuclear-motion comparison](reproducing-results.md#nuclear-model-results)
+The [six publication figures](li7-model.md#publication-figures) cover gluon and quark helicity, quark helicity flip, a focused up-valence comparison at x̄ = 0.30 and 0.60, gluon linear polarization, and TMDs for unpolarized partons. [Reproduce the figures and nuclear-motion comparison](reproducing-results.md#nuclear-model-results)
 
 ## Single-exchange octupole model
 
-The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](https://github.com/zetanaut/Li7-TMDs/tree/main/octupole) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
+The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the Bacchetta–Conti–Radici (BCR) valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](https://github.com/zetanaut/Li7-TMDs/tree/main/octupole) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.3)
 
 ## Recommended reading/running order
 

@@ -23,6 +23,8 @@ The program sums final heavy-quark spin with `(slash(p1)+mQ)` and `(slash(p2)−
 
 With the stated conjugate-amplitude-first gluon correlator index order, this contraction fixes the gluon-side signs. The physical Born matrix contracts the retained source tensor as `L_source[nu,mu]` with the amplitude-first heavy trace. Independent electron amplitudes check the helicity sign; see the [ordered-current conventions](convention-closure.md).
 
+The hard matrix $\mathsf{E}$ in the paper corresponds to $B$ in the implementation. The implementation uses $E$ for the transverse epsilon matrix that dualizes transverse indices.
+
 The code defines the four real analyzer coefficients
 
 \[

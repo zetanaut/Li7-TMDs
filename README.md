@@ -8,11 +8,11 @@ The shell-model impulse calculation gives opposite signs for the valence-quark a
 
 [![Calculated valence-quark helicity octupoles in lithium-7 as functions of transverse momentum squared](models/lithium7/figures/li7_quark_helicity.png)](docs/li7-model.md)
 
-The five publication figures show gluon and quark helicity, quark helicity flip, gluon linear polarization, and the three octupoles for unpolarized partons. [Figures and reproduction scripts](models/lithium7/figure_reproduction/README.md) The shaded areas show sensitivity to the nuclear oscillator width.
+The six publication figures show gluon and quark helicity, quark helicity flip, the up-valence response at x̄ = 0.30 and 0.60, gluon linear polarization, and octupole TMDs for unpolarized partons. [Figures and reproduction scripts](models/lithium7/figure_reproduction/README.md) The shaded areas show sensitivity to the nuclear oscillator width.
 
 ## Single-exchange octupole model
 
-The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the BCR valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
+The independent Pauli coupling generates the two upper gluon linear-polarization branches. Single-gluon exchange in the Bacchetta–Conti–Radici (BCR) valence model supplies the signed octupoles for unpolarized quarks. The tables cover all 32 coefficients per flavor at 486 kinematic cells, with separate flags for numerical resolution and positivity. [Model, tables and figures](octupole/README.md) · [Versioned data release](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.3)
 
 ## Spin algebra and response functions
 

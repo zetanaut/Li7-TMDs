@@ -18,7 +18,7 @@ In the Python 3.11 model environment, install `models/lithium7/requirements.txt`
 python models/lithium7/physical_checks/reproduce_physical_checks.py . --output-dir li7-run/physical_checks --check all
 ```
 
-The figure command reads the three packaged tables. The physical check evaluates the four nuclear-motion settings and repeats the sampled helicity peak at two quadrature orders. [Publication figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.2)
+The figure command reads the three general plotting tables and the 780-cell focused up-valence table. It redraws all six figures without running the convolution. The physical check evaluates the four nuclear-motion settings and repeats the sampled helicity peak at two quadrature orders. [Publication figures and reproduction archive](https://github.com/zetanaut/Li7-TMDs/releases/tag/octupole-v1.0.3)
 
 ## Numerical tables and historical atlases
 
